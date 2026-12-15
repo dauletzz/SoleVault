@@ -174,18 +174,31 @@ class SearchBox extends StatefulWidget {
   final String initial;
   const SearchBox(this.changed, {this.initial = '', super.key});
   @override
-  State<SearchBox> createState()=>_SearchBoxState();
+  State<SearchBox> createState() => _SearchBoxState();
 }
-class _SearchBoxState extends State<SearchBox>{
+
+class _SearchBoxState extends State<SearchBox> {
   Timer? pending;
-  void changed(String value){pending?.cancel();widget.changed(value);}
-  void schedule(String value){
+  void changed(String value) {
     pending?.cancel();
-    if(value.isEmpty){changed(value);return;}
-    pending=Timer(const Duration(milliseconds:350),()=>changed(value));
+    widget.changed(value);
   }
+
+  void schedule(String value) {
+    pending?.cancel();
+    if (value.isEmpty) {
+      changed(value);
+      return;
+    }
+    pending = Timer(const Duration(milliseconds: 350), () => changed(value));
+  }
+
   @override
-  void dispose(){pending?.cancel();super.dispose();}
+  void dispose() {
+    pending?.cancel();
+    super.dispose();
+  }
+
   @override
   Widget build(BuildContext c) => Autocomplete<Sneaker>(
     initialValue: TextEditingValue(text: widget.initial),

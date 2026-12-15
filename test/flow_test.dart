@@ -146,130 +146,138 @@ void main() {
     expect(vault.records.keys, contains('shop.one'));
     expect(vault.records['shop.one'], isNot(contains('cvv')));
   });
-  testWidgets('App journey', (t) async {
-    t.view.physicalSize = const Size(390, 860);
-    t.view.devicePixelRatio = 1;
-    addTearDown(t.view.resetPhysicalSize);
-    addTearDown(t.view.resetDevicePixelRatio);
-    GoogleFonts.config.allowRuntimeFetching = false;
-    final mem = Memory(),
-        prefs = Prefs(),
-        shop = ShopCubit(LocalShop(mem), catalog);
-    final gate = GateCubit(LocalAuth(mem), prefs, shop);
-    final appearance = await AppearanceCubit.restore(prefs);
-    final items = const CatalogCodec().decode(raw);
-    await t.runAsync(() async {
-      for (final f in {
-        'MaterialIcons': 'fonts/MaterialIcons-Regular.otf',
-        'VaultFallback': 'assets/fonts/NotoSans-Fallback.ttf',
-      }.entries) {
-        final loader = FontLoader(f.key)..addFont(rootBundle.load(f.value));
-        await loader.load();
-      }
-      final file = File('assets/intro/one.jpg');
-      final image = (await (await ui.instantiateImageCodec(
-        file.readAsBytesSync(),
-        targetWidth: 100,
-      )).getNextFrame()).image;
-      for (final p in items) {
-        for (final u in p.variants.expand((v) => v.photos)) {
-          PaintingBinding.instance.imageCache.putIfAbsent(
-            CachedNetworkImageProvider(u.toString()),
-            () => OneFrameImageStreamCompleter(
-              Future.value(ImageInfo(image: image.clone())),
-            ),
-          );
+  for (final size in const [Size(320, 568), Size(390, 860), Size(800, 1280)]) {
+    testWidgets('App journey $size', (t) async {
+      t.view.physicalSize = size;
+      t.view.devicePixelRatio = 1;
+      addTearDown(t.view.resetPhysicalSize);
+      addTearDown(t.view.resetDevicePixelRatio);
+      GoogleFonts.config.allowRuntimeFetching = false;
+      final mem = Memory(),
+          prefs = Prefs(),
+          shop = ShopCubit(LocalShop(mem), catalog);
+      final gate = GateCubit(LocalAuth(mem), prefs, shop);
+      final appearance = await AppearanceCubit.restore(prefs);
+      final items = const CatalogCodec().decode(raw);
+      await t.runAsync(() async {
+        for (final f in {
+          'MaterialIcons': 'fonts/MaterialIcons-Regular.otf',
+          'VaultFallback': 'assets/fonts/NotoSans-Fallback.ttf',
+        }.entries) {
+          final loader = FontLoader(f.key)..addFont(rootBundle.load(f.value));
+          await loader.load();
+        }
+        final file = File('assets/intro/one.jpg');
+        final image = (await (await ui.instantiateImageCodec(
+          file.readAsBytesSync(),
+          targetWidth: 100,
+        )).getNextFrame()).image;
+        for (final p in items) {
+          for (final u in p.variants.expand((v) => v.photos)) {
+            PaintingBinding.instance.imageCache.putIfAbsent(
+              CachedNetworkImageProvider(u.toString()),
+              () => OneFrameImageStreamCompleter(
+                Future.value(ImageInfo(image: image.clone())),
+              ),
+            );
+          }
+        }
+      });
+      await t.pumpWidget(
+        MultiBlocProvider(
+          providers: [
+            BlocProvider.value(value: gate),
+            BlocProvider.value(value: shop),
+            BlocProvider.value(value: appearance),
+          ],
+          child: const SoleVault(),
+        ),
+      );
+      Future<void> wait([int n = 4]) async {
+        for (int i = 0; i < n; i++) {
+          await t.pump(const Duration(milliseconds: 200));
         }
       }
-    });
-    await t.pumpWidget(
-      MultiBlocProvider(
-        providers: [
-          BlocProvider.value(value: gate),
-          BlocProvider.value(value: shop),
-          BlocProvider.value(value: appearance),
-        ],
-        child: const SoleVault(),
-      ),
-    );
-    Future<void> wait([int n = 4]) async {
-      for (int i = 0; i < n; i++) {
-        await t.pump(const Duration(milliseconds: 200));
-      }
-    }
 
-    await wait();
-    gate.move(Gate.intro);
-    await wait();
-    expect(find.text('Пропустить'), findsOneWidget);
-    await t.tap(find.text('Пропустить'));
-    await wait();
-    expect(find.text('Войти как гость'), findsOneWidget);
-    await t.ensureVisible(find.text('Войти как гость'));
-    await t.tap(find.text('Войти как гость'));
-    await wait(11);
-    expect(gate.state, Gate.member);
-    final r = GoRouter.of(t.element(find.byType(NavigationBar)));
-    void check() => expect(t.takeException(), isNull);
-    check();
-    for (final path in [
-      '/catalog',
-      '/favorites',
-      '/profile',
-      '/settings',
-      '/daily',
-      '/match',
-      '/compare',
-      '/shoe/sv094',
-    ]) {
-      r.go(path);
+      await wait();
+      final router = GoRouter.of(t.element(find.byType(Navigator).first));
+      router.go('narxoz://store/product/sv094');
+      await wait();
+      gate.move(Gate.intro);
+      await wait();
+      expect(find.text('Пропустить'), findsOneWidget);
+      await t.tap(find.text('Пропустить'));
+      await wait();
+      expect(find.text('Войти как гость'), findsOneWidget);
+      await t.ensureVisible(find.text('Войти как гость'));
+      await t.tap(find.text('Войти как гость'));
+      await wait(11);
+      expect(gate.state, Gate.member);
+      expect(find.text('360°'), findsOneWidget);
+      router.go('/');
+      await wait();
+      final r = GoRouter.of(t.element(find.byType(NavigationBar)));
+      void check() => expect(t.takeException(), isNull);
+      check();
+      for (final path in [
+        '/catalog',
+        '/favorites',
+        '/profile',
+        '/settings',
+        '/daily',
+        '/match',
+        '/compare',
+        '/shoe/sv094',
+      ]) {
+        r.go(path);
+        await wait();
+        check();
+      }
+      await t.tap(find.text('360°'));
       await wait();
       check();
-    }
-    await t.tap(find.text('360°'));
-    await wait();
-    check();
-    final p = shop.state.products.first, v = p.variants.first;
-    shop.add(
-      BagItem(
-        shoe: p,
-        variantId: v.id,
-        size: v.stock.keys.firstWhere(v.available),
-      ),
-    );
-    shop.remember('addresses', {
-      'id': 'addr',
-      'city': 'Almaty',
-      'street': 'Abay 10',
-      'name': 'Alex',
-      'phone': '77000000000',
-    });
-    r.go('/bag');
-    await wait();
-    check();
-    r.push('/checkout');
-    await wait();
-    check();
-    for (int i = 0; i < 2; i++) {
+      final p = shop.state.products.first, v = p.variants.first;
+      shop.add(
+        BagItem(
+          shoe: p,
+          variantId: v.id,
+          size: v.stock.keys.firstWhere(v.available),
+        ),
+      );
+      shop.remember('addresses', {
+        'id': 'addr',
+        'city': 'Almaty',
+        'street': 'Abay 10',
+        'name': 'Alex',
+        'phone': '77000000000',
+      });
+      r.go('/bag');
+      await wait();
+      check();
+      r.push('/checkout');
+      await wait();
+      check();
+      for (int i = 0; i < 2; i++) {
+        await t.tap(find.text('Продолжить'));
+        await wait();
+      }
+      await t.tap(find.text('Наличные'));
+      await wait();
       await t.tap(find.text('Продолжить'));
       await wait();
-    }
-    await t.tap(find.text('Наличные'));
-    await wait();
-    await t.tap(find.text('Продолжить'));
-    await wait();
-    await t.tap(find.textContaining('Подтвердить ·'));
-    await wait(14);
-    expect(shop.state.orders.length, 1);
-    check();
-    r.go('/profile');
-    await wait();
-    await gate.logout();
-    await wait();
-    expect(find.text('Войти как гость'), findsOneWidget);
-    await t.pumpWidget(const SizedBox());
-    await gate.close();
-    await shop.close();
-    await appearance.close();
-  });
+      await t.tap(find.textContaining('Подтвердить ·'));
+      await wait(14);
+      expect(shop.state.orders.length, 1);
+      check();
+      r.go('/profile');
+      await wait();
+      await gate.logout();
+      await wait();
+      expect(find.text('Войти как гость'), findsOneWidget);
+      await t.pumpWidget(const SizedBox());
+      await gate.close();
+      await shop.close();
+      await appearance.close();
+    });
+  }
 }
