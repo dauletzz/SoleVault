@@ -1,3 +1,4 @@
+import 'feed.dart';
 import 'dart:async';
 import '../../../core/presentation/ui.dart';
 import '../domain/catalog.dart';
@@ -358,6 +359,11 @@ class _CatalogState extends State<Catalog> {
               p.title.toLowerCase().contains(search.toLowerCase().trim()),
         )
         .toList();
+    if(order==SortOrder.featured){
+      final online=list.where((p)=>p.id.startsWith('dj')).toList();
+      list.removeWhere((p)=>p.id.startsWith('dj'));
+      list.insertAll(0,online);
+    }
     switch (order) {
       case SortOrder.lowPrice:
         list.sort((a, b) => a.price.compareTo(b.price));
@@ -379,6 +385,7 @@ class _CatalogState extends State<Catalog> {
             sliver: SliverToBoxAdapter(
               child: Column(
                 children: [
+                  const FeedStatus(),
                   SearchBox((v) => setState(() => search = v)),
                   sm,
                   Wrap(

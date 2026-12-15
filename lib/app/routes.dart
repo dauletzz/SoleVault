@@ -1,3 +1,4 @@
+import '../features/catalog/presentation/feed.dart';
 import '../core/presentation/ui.dart';
 import '../features/auth/presentation/entry.dart';
 import '../features/auth/presentation/gate.dart';
@@ -83,10 +84,10 @@ GoRouter routes(GateCubit auth) {
           route('/', (_, s) => const Home()),
           route(
             '/catalog',
-            (_, s) => Catalog(
+            (_, s) => FeedGate(child:Catalog(
               s.uri.queryParameters['filter'] ?? '',
               key: ValueKey(s.uri.toString()),
-            ),
+            )),
           ),
           route('/favorites', (_, s) => const FavoritesPage()),
           route('/bag', (_, s) => const BagPage()),
