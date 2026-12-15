@@ -15,6 +15,13 @@ class CatalogCodec {
     stock: (m['stock'] as Json).map((k, v) => MapEntry(int.parse(k), v as int)),
     photos: (m['photos'] as List).cast<String>().map(Uri.parse).toList(),
   );
+  int _tenge(Object? value) {
+    final amount=(value as num).toDouble();
+    if(!amount.isFinite || amount!=amount.truncateToDouble()) {
+      throw const FormatException('Expected whole tenge');
+    }
+    return amount.toInt();
+  }
   Sneaker _product(Json m) => Sneaker(
     id: m['id'] as String,
     brand: m['brand'] as String,
@@ -22,8 +29,8 @@ class CatalogCodec {
     description: m['description'] as String,
     category: Category.values.byName(m['category'] as String),
     tag: Label.values.singleWhere((t) => t.title == m['tag']),
-    price: m['price'] as int,
-    originalPrice: m['originalPrice'] as int,
+    price: _tenge(m['price']),
+    originalPrice: _tenge(m['originalPrice']),
     rating: Rating((m['stars'] as List).cast<int>()),
     variants: (m['variants'] as List).cast<Json>().map(_variant).toList(),
   );
