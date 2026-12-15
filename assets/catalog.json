@@ -1,0 +1,4292 @@
+[
+  {
+    "id": "sv094",
+    "model": "Air Force 1 '07",
+    "brand": "Nike",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 64900,
+    "originalPrice": 64900,
+    "stars": [
+      0,
+      1,
+      3,
+      19,
+      66
+    ],
+    "description": "Низкий силуэт из гладкой кожи. Перфорация на мыске и широкая подошва сохраняют пропорции баскетбольной классики.",
+    "variants": [
+      {
+        "id": "v40_64",
+        "name": "White/White",
+        "tone": "white",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 4,
+          "39": 1,
+          "40": 0,
+          "41": 7,
+          "42": 6,
+          "43": 4,
+          "44": 2,
+          "45": 0,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/products/CW2288-111-PHSLH000-2000_ded9c2e6-e110-44eb-8780-6b956f33bbb3.jpg?v=1671743885&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/products/CW2288-111-PHCFH001-2000_84370642-b654-4b71-a95c-fd97e79b46eb.jpg?v=1700078480&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/products/CW2288-111-PHSRH001-2000_a677465c-912e-4880-a995-1e8264a7ba76.jpg?v=1700078480&width=840"
+        ]
+      },
+      {
+        "id": "v40_120",
+        "name": "Black/Black",
+        "tone": "black",
+        "stock": {
+          "36": 8,
+          "37": 1,
+          "38": 7,
+          "39": 0,
+          "40": 0,
+          "41": 0,
+          "42": 3,
+          "43": 8,
+          "44": 8,
+          "45": 1,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/products/fc4622c4-2769-4665-aa6e-42c974a7705e_c863f52b-6a19-45b4-afc3-5a3031e167f0.jpg?v=1675270273&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/products/900c2ac8-8a3e-45f7-aac7-c92ccce8505a_95ea78f0-5ed6-4ef3-8595-3f29f15dc3f2.jpg?v=1714497106&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/products/7cd0845e-4eba-4ccf-8237-bc47f1e31f3e_704d7f3b-be99-4aac-b014-d9590f96d35f.jpg?v=1714497106&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv024",
+    "model": "Gel-Kayano 14",
+    "brand": "ASICS",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 94900,
+    "originalPrice": 94900,
+    "stars": [
+      2,
+      1,
+      3,
+      20,
+      57
+    ],
+    "description": "Выразительная сетка, блестящие накладки и видимые вставки GEL. Пара в духе технических беговых моделей нулевых.",
+    "variants": [
+      {
+        "id": "v40_183",
+        "name": "Illusion Blue/Pure Silver",
+        "tone": "blue",
+        "stock": {
+          "36": 2,
+          "37": 3,
+          "38": 0,
+          "39": 4,
+          "40": 5,
+          "41": 0,
+          "42": 7,
+          "43": 4,
+          "44": 0,
+          "45": 8,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-KAYANO14-1203A537.402-WB-1.jpg?v=1791587096&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-KAYANO14-1203A537.402-WB-6.jpg?v=1791587096&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-KAYANO14-1203A537.402-WB-2.jpg?v=1791587096&width=840"
+        ]
+      },
+      {
+        "id": "v40_235",
+        "name": "Lime Zest/Pure Silver",
+        "tone": "green",
+        "stock": {
+          "36": 0,
+          "37": 8,
+          "38": 6,
+          "39": 0,
+          "40": 6,
+          "41": 2,
+          "42": 3,
+          "43": 1,
+          "44": 5,
+          "45": 0,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-KAYANO14-1203A537.301-WB-1.jpg?v=1791587648&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-KAYANO14-1203A537.301-WB-6.jpg?v=1791587647&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-KAYANO14-1203A537.301-WB-2.jpg?v=1791587648&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv051",
+    "model": "Air Jordan 1 Low",
+    "brand": "Jordan",
+    "category": "basketball",
+    "tag": "Sale",
+    "price": 79900,
+    "originalPrice": 99900,
+    "stars": [
+      2,
+      2,
+      2,
+      15,
+      60
+    ],
+    "description": "Низкий воротник оставляет щиколотку открытой, а контрастные панели подчёркивают линию от пятки до мыска.",
+    "variants": [
+      {
+        "id": "v1_115",
+        "name": "Summit White/Black",
+        "tone": "white",
+        "stock": {
+          "36": 5,
+          "37": 8,
+          "38": 0,
+          "39": 0,
+          "40": 1,
+          "41": 3,
+          "42": 5,
+          "43": 7,
+          "44": 1,
+          "45": 0,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IZ5846-101_PHSLH000-2000.jpg?v=1794433899&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IZ5846-101_PHCFH001-2000.jpg?v=1794433899&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IZ5846-101_PHSRH001-2000.jpg?v=1794433899&width=840"
+        ]
+      },
+      {
+        "id": "v40_9",
+        "name": "Shadow Brown/Brown Kelp",
+        "tone": "brown",
+        "stock": {
+          "36": 8,
+          "37": 4,
+          "38": 0,
+          "39": 0,
+          "40": 3,
+          "41": 3,
+          "42": 6,
+          "43": 0,
+          "44": 4,
+          "45": 1,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_DC0774-200_PHSLH000-2000.jpg?v=1759262633&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_DC0774-200_PHSRH001-2000.jpg?v=1689874539&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_DC0774-200_PHCFH001-2000.jpg?v=1689874539&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv008",
+    "model": "Samba OG",
+    "brand": "adidas",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 59900,
+    "originalPrice": 59900,
+    "stars": [
+      1,
+      3,
+      4,
+      17,
+      118
+    ],
+    "description": "Узкий профиль, замшевая накладка на носке и низкая подошва из резины. Хорошо сочетаются с прямыми джинсами.",
+    "variants": [
+      {
+        "id": "v40_52",
+        "name": "Core Black/Cloud White",
+        "tone": "black",
+        "stock": {
+          "36": 8,
+          "37": 3,
+          "38": 7,
+          "39": 0,
+          "40": 5,
+          "41": 4,
+          "42": 3,
+          "43": 8,
+          "44": 2,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-SAMBA-B75807-WB-1.jpg?v=1793402383&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-SAMBA-B75807-WB-6.jpg?v=1793402383&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-SAMBA-B75807-WB-2.jpg?v=1793402383&width=840"
+        ]
+      },
+      {
+        "id": "v1_87",
+        "name": "Team Navy Blue/Off White",
+        "tone": "blue",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 5,
+          "39": 0,
+          "40": 5,
+          "41": 4,
+          "42": 8,
+          "43": 0,
+          "44": 8,
+          "45": 3,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-SAMBA-LA2432-WB-EDIT-1.jpg?v=1796409129&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-SAMBA-LA2432-WB-EDIT-2.jpg?v=1796409129&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-SAMBA-LA2432-WB-EDIT-3.jpg?v=1796409129&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv039",
+    "model": "Bondi 9",
+    "brand": "HOKA",
+    "category": "running",
+    "tag": "Sale",
+    "price": 98900,
+    "originalPrice": 113900,
+    "stars": [
+      0,
+      0,
+      2,
+      13,
+      149
+    ],
+    "description": "Высокая межподошва и мягкий перекат для спокойных пробежек. Широкое основание поддерживает пятку при приземлении.",
+    "variants": [
+      {
+        "id": "v1_233",
+        "name": "Vanilla/Birch",
+        "tone": "cream",
+        "stock": {
+          "36": 7,
+          "37": 2,
+          "38": 0,
+          "39": 7,
+          "40": 2,
+          "41": 0,
+          "42": 4,
+          "43": 7,
+          "44": 5,
+          "45": 7,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-BONDI9-1162012-VCH-WB-1-WMNS-EDIT_0.jpg?v=1792536939&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-BONDI9-1162012-VCH-WB-6-WMNS-EDIT_1.jpg?v=1792536950&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-BONDI9-1162012-VCH-WB-2-WMNS-EDIT_2.jpg?v=1792536958&width=840"
+        ]
+      },
+      {
+        "id": "v40_24",
+        "name": "White/White",
+        "tone": "white",
+        "stock": {
+          "36": 6,
+          "37": 4,
+          "38": 0,
+          "39": 0,
+          "40": 8,
+          "41": 7,
+          "42": 8,
+          "43": 0,
+          "44": 4,
+          "45": 2,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Hoka-Bondi9-1162012-WWH-WB-1.jpg?v=1759276899&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Hoka-Bondi9-1162012-WWH-WB-6.jpg?v=1741029926&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Hoka-Bondi9-1162012-WWH-WB-2.jpg?v=1741029926&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv082",
+    "model": "9060",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 89900,
+    "originalPrice": 89900,
+    "stars": [
+      0,
+      1,
+      2,
+      15,
+      84
+    ],
+    "description": "Многослойный верх и скульптурная подошва с раздельными сегментами. Объёмный силуэт особенно заметен в профиль.",
+    "variants": [
+      {
+        "id": "v1_124",
+        "name": "Timberwolf/Black Cement",
+        "tone": "grey",
+        "stock": {
+          "36": 4,
+          "37": 4,
+          "38": 7,
+          "39": 2,
+          "40": 0,
+          "41": 2,
+          "42": 1,
+          "43": 6,
+          "44": 6,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-9060-U90606H1-WB-EDIT-1.jpg?v=1794431387&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-9060-U90606H1-WB-EDIT-6.jpg?v=1794431387&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-9060-U90606H1-WB-EDIT-2.jpg?v=1794431387&width=840"
+        ]
+      },
+      {
+        "id": "v1_148",
+        "name": "Black/Castlerock",
+        "tone": "black",
+        "stock": {
+          "36": 8,
+          "37": 3,
+          "38": 8,
+          "39": 0,
+          "40": 0,
+          "41": 8,
+          "42": 0,
+          "43": 6,
+          "44": 6,
+          "45": 2,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-9060-U90603VF-WB-EDIT-1.jpg?v=1794430571&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-9060-U90603VF-WB-EDIT-6.jpg?v=1794430571&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-9060-U90603VF-WB-EDIT-2.jpg?v=1794430571&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv121",
+    "model": "Nahmias x Puma Suede Crochet SB",
+    "brand": "PUMA",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 85900,
+    "originalPrice": 85900,
+    "stars": [
+      1,
+      0,
+      4,
+      20,
+      103
+    ],
+    "description": "В версии Nahmias рельефное плетение дополняет привычную форму Suede. Контраст фактур виден даже на боковой полосе.",
+    "variants": [
+      {
+        "id": "v1_210",
+        "name": "Bluemazing/Yellow Sizzle",
+        "tone": "blue",
+        "stock": {
+          "36": 6,
+          "37": 6,
+          "38": 7,
+          "39": 0,
+          "40": 1,
+          "41": 6,
+          "42": 2,
+          "43": 0,
+          "44": 7,
+          "45": 0,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Puma-NahmiasxPumaSuedeCrochetSB-Bluemazing-YellowSizzle-41152202-WB-EDIT-1.jpg?v=1795210799&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Puma-NahmiasxPumaSuedeCrochetSB-Bluemazing-YellowSizzle-41152202-WB-EDIT-6.jpg?v=1795210799&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Puma-NahmiasxPumaSuedeCrochetSB-Bluemazing-YellowSizzle-41152202-WB-EDIT-2.jpg?v=1795210799&width=840"
+        ]
+      },
+      {
+        "id": "v40_176",
+        "name": "Espresso Bean/Burnt Sand",
+        "tone": "brown",
+        "stock": {
+          "36": 1,
+          "37": 0,
+          "38": 5,
+          "39": 4,
+          "40": 0,
+          "41": 7,
+          "42": 0,
+          "43": 4,
+          "44": 3,
+          "45": 2,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Puma-NahmiasxPumaSuedeCrochetSB-EspressoBean-BurntSand-41152205-WB-EDIT-1.jpg?v=1795210863&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Puma-NahmiasxPumaSuedeCrochetSB-EspressoBean-BurntSand-41152205-WB-EDIT-6.jpg?v=1795210863&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Puma-NahmiasxPumaSuedeCrochetSB-EspressoBean-BurntSand-41152205-WB-EDIT-2.jpg?v=1795210863&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv139",
+    "model": "LX Authentic 44",
+    "brand": "Vans",
+    "category": "skate",
+    "tag": "Sale",
+    "price": 43900,
+    "originalPrice": 53900,
+    "stars": [
+      1,
+      1,
+      4,
+      9,
+      148
+    ],
+    "description": "Минималистичная шнуровка, низкие борта и плоская подошва. Вымытый цвет подчёркивает фактуру ткани.",
+    "variants": [
+      {
+        "id": "v8_190",
+        "name": "Faded Black",
+        "tone": "black",
+        "stock": {
+          "36": 6,
+          "37": 0,
+          "38": 8,
+          "39": 1,
+          "40": 1,
+          "41": 3,
+          "42": 0,
+          "43": 0,
+          "44": 3,
+          "45": 5,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z6REMV_01.jpg?v=1793901786&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z6REMV_02.jpg?v=1793901786&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/VN000Z6REMV_03.jpg?v=1793901786&width=840"
+        ]
+      },
+      {
+        "id": "v8_192",
+        "name": "Autumn Brown",
+        "tone": "brown",
+        "stock": {
+          "36": 0,
+          "37": 1,
+          "38": 5,
+          "39": 4,
+          "40": 2,
+          "41": 0,
+          "42": 2,
+          "43": 7,
+          "44": 1,
+          "45": 1,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/vans-lx-authentic-44-field-autumn-brown-1.jpg?v=1793901740&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/Premium-Authentic-Shoe-VANS-ALT1_b13248c7-c6da-4c13-829f-8be89df7982f.jpg?v=1793901740&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/Premium-Authentic-Shoe-VANS-ALT3_a750e352-fdfe-4169-88c8-4b6674f09dcd.jpg?v=1793901740&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv131",
+    "model": "Curry 11",
+    "brand": "Under Armour",
+    "category": "basketball",
+    "tag": "Hot",
+    "price": 97900,
+    "originalPrice": 97900,
+    "stars": [
+      0,
+      0,
+      4,
+      9,
+      154
+    ],
+    "description": "Лёгкая баскетбольная модель линейки Curry. Верх плотно охватывает середину стопы, подошва рассчитана на резкие смены направления.",
+    "variants": [
+      {
+        "id": "v29_62",
+        "name": "Young Wolf",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 7,
+          "38": 5,
+          "39": 5,
+          "40": 8,
+          "41": 4,
+          "42": 3,
+          "43": 1,
+          "44": 1,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027723-101-under-armour-curry-11-young-wolf-scarpa-da-basket-stephen-curry-nba-1-1000x1000.jpg?v=1713192299&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027723-101-under-armour-curry-11-young-wolf-scarpa-da-basket-stephen-curry-nba-5-1000x1000.jpg?v=1713192306&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027723-101-under-armour-curry-11-young-wolf-scarpa-da-basket-stephen-curry-nba-0-1000x1000.jpg?v=1713192308&width=840"
+        ]
+      },
+      {
+        "id": "v29_64",
+        "name": "Mouthguard",
+        "tone": "blue",
+        "stock": {
+          "36": 8,
+          "37": 3,
+          "38": 6,
+          "39": 0,
+          "40": 5,
+          "41": 7,
+          "42": 3,
+          "43": 0,
+          "44": 3,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027725-400-under-urmour-curry-11-mouthguard-scarpa-da-basket-stephen-curry-nba-0-1000x1000.jpg?v=1712671249&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027725-400-under-urmour-curry-11-mouthguard-scarpa-da-basket-stephen-curry-nba-4-1000x1000.jpg?v=1712671258&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027725-400-under-urmour-curry-11-mouthguard-scarpa-da-basket-stephen-curry-nba-2-1000x1000.jpg?v=1712671262&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv122",
+    "model": "Workout Plus",
+    "brand": "Reebok",
+    "category": "lifestyle",
+    "tag": "Sale",
+    "price": 52900,
+    "originalPrice": 67900,
+    "stars": [
+      0,
+      1,
+      5,
+      16,
+      108
+    ],
+    "description": "Кожаный верх с фирменной H-образной деталью на боковине. Невысокий профиль отсылает к залам восьмидесятых.",
+    "variants": [
+      {
+        "id": "v37_5",
+        "name": "Chalk/Dark Green",
+        "tone": "cream",
+        "stock": {
+          "36": 0,
+          "37": 5,
+          "38": 8,
+          "39": 0,
+          "40": 6,
+          "41": 4,
+          "42": 1,
+          "43": 0,
+          "44": 5,
+          "45": 2,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-REEBOK-WORKOUT-100247413-WB-1.jpg?v=1761808179&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-REEBOK-WORKOUT-100247413-WB-6.jpg?v=1761808214&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-REEBOK-WORKOUT-100247413-WB-2.jpg?v=1761808214&width=840"
+        ]
+      },
+      {
+        "id": "v37_6",
+        "name": "White/Vector Blue",
+        "tone": "white",
+        "stock": {
+          "36": 2,
+          "37": 0,
+          "38": 0,
+          "39": 3,
+          "40": 5,
+          "41": 1,
+          "42": 0,
+          "43": 5,
+          "44": 4,
+          "45": 2,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-REEBOK-WORKOUT-143323100-WB-1.jpg?v=1761808743&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-REEBOK-WORKOUT-143323100-WB-6.jpg?v=1761808743&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-REEBOK-WORKOUT-143323100-WB-2.jpg?v=1761808743&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv031",
+    "model": "Chuck 70 Hi",
+    "brand": "Converse",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 49900,
+    "originalPrice": 49900,
+    "stars": [
+      0,
+      3,
+      3,
+      15,
+      173
+    ],
+    "description": "Высокие кеды из плотного канваса с резиновым мысом, глянцевым рантом и круглой нашивкой у щиколотки.",
+    "variants": [
+      {
+        "id": "v1_26",
+        "name": "White/Garnet",
+        "tone": "white",
+        "stock": {
+          "36": 7,
+          "37": 6,
+          "38": 8,
+          "39": 1,
+          "40": 0,
+          "41": 1,
+          "42": 1,
+          "43": 0,
+          "44": 5,
+          "45": 4,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-CONVERSE-Chuck70Hi-White-Garnet-162056C-WB-1.jpg?v=1752602285&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-CONVERSE-Chuck70Hi-White-Garnet-162056C-WB-5.jpg?v=1752602285&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-CONVERSE-Chuck70Hi-White-Garnet-162056C-WB-2.jpg?v=1752602285&width=840"
+        ]
+      },
+      {
+        "id": "v1_84",
+        "name": "Black/Egret",
+        "tone": "black",
+        "stock": {
+          "36": 6,
+          "37": 0,
+          "38": 8,
+          "39": 7,
+          "40": 1,
+          "41": 0,
+          "42": 2,
+          "43": 3,
+          "44": 7,
+          "45": 7,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-CONVERSE-CHUCK70-A20047C-WB-1.jpg?v=1793735636&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-CONVERSE-CHUCK70-A20047C-WB-6.jpg?v=1793735636&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-CONVERSE-CHUCK70-A20047C-WB-2.jpg?v=1793735636&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv127",
+    "model": "ProGrid Omni 9",
+    "brand": "Saucony",
+    "category": "running",
+    "tag": "Hot",
+    "price": 82900,
+    "originalPrice": 82900,
+    "stars": [
+      2,
+      2,
+      6,
+      16,
+      63
+    ],
+    "description": "Сетчатая основа с округлыми накладками. Сегменты подошвы подчёркивают геометрию архивной серии ProGrid.",
+    "variants": [
+      {
+        "id": "v8_210",
+        "name": "Owl - Multi",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 5,
+          "38": 6,
+          "39": 0,
+          "40": 8,
+          "41": 1,
+          "42": 3,
+          "43": 0,
+          "44": 3,
+          "45": 7,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_13.jpg?v=1793651982&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_14.jpg?v=1793651982&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_16.jpg?v=1793651982&width=840"
+        ]
+      },
+      {
+        "id": "v8_213",
+        "name": "Black - Torte",
+        "tone": "black",
+        "stock": {
+          "36": 7,
+          "37": 8,
+          "38": 3,
+          "39": 0,
+          "40": 7,
+          "41": 7,
+          "42": 4,
+          "43": 0,
+          "44": 3,
+          "45": 0,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1_b87c6101-3904-4176-8c46-c5e6dccd9baa.jpg?v=1793651989&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/S101279-1001_sivasdescalzo-Saucony-PROGRID_OMNI_9-1788866838-2.jpg?v=1793651989&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/S101279-1001_sivasdescalzo-Saucony-PROGRID_OMNI_9-1788866884-4.jpg?v=1793651990&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv124",
+    "model": "XT-6 GTX Black",
+    "brand": "Salomon",
+    "category": "running",
+    "tag": "Sale",
+    "price": 119900,
+    "originalPrice": 139900,
+    "stars": [
+      0,
+      0,
+      4,
+      10,
+      46
+    ],
+    "description": "Трейловый силуэт с быстрой шнуровкой и защитой носка. Версия GTX рассчитана на мокрые улицы и грунтовые дорожки.",
+    "variants": [
+      {
+        "id": "v5_43",
+        "name": "Icy Pink - Dawn Pink",
+        "tone": "pink",
+        "stock": {
+          "36": 6,
+          "37": 4,
+          "38": 0,
+          "39": 2,
+          "40": 0,
+          "41": 6,
+          "42": 3,
+          "43": 5,
+          "44": 4,
+          "45": 0,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/L49215600_salomon_xt_6_gtx_black__icy_pink___dawn_pink_1_c8b2744b-160e-4e95-b682-52bd07275005.jpg?v=1792047582&width=840",
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/L49215600_salomon_xt_6_gtx_black__icy_pink___dawn_pink_3_1504cf4c-1b3d-41af-a5f0-4e3fce54dbaf.jpg?v=1792047582&width=840",
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/L49215600_salomon_xt_6_gtx_black__icy_pink___dawn_pink_4_0e2e5da4-5d00-4fd9-994c-7a4ada89edf2.jpg?v=1792047582&width=840"
+        ]
+      },
+      {
+        "id": "v39_65",
+        "name": "Black - Ftw Silver",
+        "tone": "black",
+        "stock": {
+          "36": 7,
+          "37": 1,
+          "38": 0,
+          "39": 2,
+          "40": 0,
+          "41": 3,
+          "42": 2,
+          "43": 1,
+          "44": 8,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/L47450600_salomon_sportstyle_xt_6_gtx_black__black___ftw_silver_5_fe5e7537-4306-4c1f-b21f-371b092d4137.jpg?v=1755856599&width=840",
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/L47450600_salomon_sportstyle_xt_6_gtx_black__black___ftw_silver_7_d6ff8523-141e-47d6-b6a9-57a8e9013283.jpg?v=1755856599&width=840",
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/L47450600_salomon_sportstyle_xt_6_gtx_black__black___ftw_silver_6_e5c47244-f855-4e16-b8e2-8fd0cc7ab59a.jpg?v=1755856599&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv000",
+    "model": "4D Futurecraft",
+    "brand": "adidas",
+    "category": "running",
+    "tag": "Hot",
+    "price": 109900,
+    "originalPrice": 109900,
+    "stars": [
+      1,
+      1,
+      4,
+      20,
+      108
+    ],
+    "description": "Под пяткой видна открытая решётчатая структура 4D. Мягкий вязаный верх контрастирует с геометрией основания.",
+    "variants": [
+      {
+        "id": "v10_210",
+        "name": "Core Black/Carbon",
+        "tone": "black",
+        "stock": {
+          "36": 0,
+          "37": 3,
+          "38": 3,
+          "39": 4,
+          "40": 1,
+          "41": 8,
+          "42": 7,
+          "43": 0,
+          "44": 8,
+          "45": 0,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/Adidas-Originals-4D-Futurecraft---Core-Black-Carbon-Q46228---07-02-2021---01.jpg?v=1625271257&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/Adidas-Originals-4D-Futurecraft---Core-Black-Carbon-Q46228---07-02-2021---01-2.jpg?v=1625271256&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/Adidas-Originals-4D-Futurecraft---Core-Black-Carbon-Q46228---07-02-2021---01-3.jpg?v=1625271257&width=840"
+        ]
+      },
+      {
+        "id": "v10_211",
+        "name": "Crystal White/Chalk White",
+        "tone": "white",
+        "stock": {
+          "36": 1,
+          "37": 0,
+          "38": 8,
+          "39": 2,
+          "40": 1,
+          "41": 3,
+          "42": 0,
+          "43": 2,
+          "44": 0,
+          "45": 8,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/Adidas-Originals-4D-Future---Crystal-White-Chalk-White-Q46229---09-25-2021---01.jpg?v=1632678040&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/Adidas-Originals-4D-Future---Crystal-White-Chalk-White-Q46229---09-25-2021---01-2.jpg?v=1632678041&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/Adidas-Originals-4D-Future---Crystal-White-Chalk-White-Q46229---09-25-2021---01-3.jpg?v=1632678040&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv001",
+    "model": "Adistar XLG 2.0",
+    "brand": "adidas",
+    "category": "lifestyle",
+    "tag": "Sale",
+    "price": 76900,
+    "originalPrice": 91900,
+    "stars": [
+      0,
+      2,
+      3,
+      14,
+      116
+    ],
+    "description": "Серебристые линии, крупные панели и расширенная пятка меняют пропорции классической беговой модели Adistar.",
+    "variants": [
+      {
+        "id": "v1_165",
+        "name": "Core Black/Clear Sky",
+        "tone": "blue",
+        "stock": {
+          "36": 5,
+          "37": 5,
+          "38": 0,
+          "39": 4,
+          "40": 8,
+          "41": 0,
+          "42": 2,
+          "43": 1,
+          "44": 1,
+          "45": 0,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-ADISTAR-KH7376-WB-EDIT-1.jpg?v=1796407608&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-AdistarXLG2.0-IG-2.jpg?v=1796407615&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-AdistarXLG2.0-IG-1.jpg?v=1796407615&width=840"
+        ]
+      },
+      {
+        "id": "v40_193",
+        "name": "Core Black/Iron Metallic",
+        "tone": "grey",
+        "stock": {
+          "36": 1,
+          "37": 3,
+          "38": 0,
+          "39": 2,
+          "40": 7,
+          "41": 7,
+          "42": 0,
+          "43": 4,
+          "44": 3,
+          "45": 0,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker_Politics_Adidas-AdistarXLG2.0-KK2899-WB_1.jpg?v=1788228684&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker_Politics_Adidas-AdistarXLG2.0-KK2899-WB_6.jpg?v=1788228684&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker_Politics_Adidas-AdistarXLG2.0-KK2899-WB_2.jpg?v=1788228684&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv003",
+    "model": "Handball Spezial",
+    "brand": "adidas",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 56900,
+    "originalPrice": 56900,
+    "stars": [
+      1,
+      3,
+      2,
+      18,
+      174
+    ],
+    "description": "Мягкая замша и Т-образная накладка на мыске. Низкая резиновая подошва напоминает об истории модели в зальном спорте.",
+    "variants": [
+      {
+        "id": "v1_32",
+        "name": "Off White/Wonder Mauve",
+        "tone": "cream",
+        "stock": {
+          "36": 4,
+          "37": 1,
+          "38": 3,
+          "39": 7,
+          "40": 0,
+          "41": 8,
+          "42": 5,
+          "43": 5,
+          "44": 1,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Women_sAdidasHandballSpezial-Owhite_WonmauSneakerPoliticsWhites1.jpg?v=1792003814&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Women_sAdidasHandballSpezial-Owhite_WonmauSneakerPoliticsWhites6.jpg?v=1792003814&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Women_sAdidasHandballSpezial-Owhite_WonmauSneakerPoliticsWhites2.jpg?v=1792003814&width=840"
+        ]
+      },
+      {
+        "id": "v1_42",
+        "name": "Branch/Cream White",
+        "tone": "green",
+        "stock": {
+          "36": 4,
+          "37": 8,
+          "38": 0,
+          "39": 2,
+          "40": 7,
+          "41": 6,
+          "42": 0,
+          "43": 0,
+          "44": 4,
+          "45": 3,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-HANDBALL-KJ7417-WB-EDIT-1.jpg?v=1796758727&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-HANDBALL-KJ7417-WB-EDIT-2.jpg?v=1796758727&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-HANDBALL-KJ7417-WB-EDIT-3.jpg?v=1796758727&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv006",
+    "model": "Japan",
+    "brand": "adidas",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 65900,
+    "originalPrice": 65900,
+    "stars": [
+      1,
+      1,
+      2,
+      20,
+      117
+    ],
+    "description": "Тонкий рант, удлинённый носок и лаконичная строчка. Лёгкая ретропара с плоской посадкой.",
+    "variants": [
+      {
+        "id": "v1_83",
+        "name": "Vivid Red/Cloud White",
+        "tone": "red",
+        "stock": {
+          "36": 4,
+          "37": 4,
+          "38": 0,
+          "39": 1,
+          "40": 0,
+          "41": 6,
+          "42": 3,
+          "43": 5,
+          "44": 2,
+          "45": 0,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JAPAN-KJ4912-WB-EDIT-1.jpg?v=1796410325&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JAPAN-KJ4912-WB-EDIT-2.jpg?v=1796410325&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JAPAN-KJ4912-WB-EDIT-3.jpg?v=1796410325&width=840"
+        ]
+      },
+      {
+        "id": "v40_85",
+        "name": "Preloved Brown/Alumina",
+        "tone": "brown",
+        "stock": {
+          "36": 5,
+          "37": 3,
+          "38": 4,
+          "39": 0,
+          "40": 5,
+          "41": 5,
+          "42": 0,
+          "43": 7,
+          "44": 6,
+          "45": 6,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-WmnsJapanPrelovedBrown-KJ4923-WB-1.jpg?v=1791319184&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-WmnsJapanPrelovedBrown-KJ4923-WB-6.jpg?v=1791319184&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-WmnsJapanPrelovedBrown-KJ4923-WB-3.jpg?v=1791319184&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv007",
+    "model": "Samba LT",
+    "brand": "adidas",
+    "category": "lifestyle",
+    "tag": "Sale",
+    "price": 64900,
+    "originalPrice": 79900,
+    "stars": [
+      0,
+      1,
+      5,
+      17,
+      72
+    ],
+    "description": "Главная деталь модели LT — удлинённый откидной язычок. Под ним скрывается большая часть шнуровки.",
+    "variants": [
+      {
+        "id": "v1_15",
+        "name": "Cloud White/Core Black",
+        "tone": "white",
+        "stock": {
+          "36": 1,
+          "37": 0,
+          "38": 2,
+          "39": 8,
+          "40": 0,
+          "41": 5,
+          "42": 1,
+          "43": 7,
+          "44": 8,
+          "45": 4,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-SambaLT-IG4279-WB-1.jpg?v=1717010329&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-SambaLT-IG4279-WB-6.jpg?v=1717010349&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-SambaLT-IG4279-WB-2.jpg?v=1717010349&width=840"
+        ]
+      },
+      {
+        "id": "v40_70",
+        "name": "Core Black/Cloud White",
+        "tone": "black",
+        "stock": {
+          "36": 0,
+          "37": 5,
+          "38": 6,
+          "39": 2,
+          "40": 5,
+          "41": 8,
+          "42": 1,
+          "43": 4,
+          "44": 0,
+          "45": 2,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-SambaLT-IG2010-WB-1.jpg?v=1759269717&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-SambaLT-IG2010-WB-6.jpg?v=1716916255&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Adidas-SambaLT-IG2010-WB-2.jpg?v=1716916255&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv010",
+    "model": "adidas x Bad Bunny BadBo 1.0",
+    "brand": "adidas",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 112900,
+    "originalPrice": 112900,
+    "stars": [
+      2,
+      3,
+      4,
+      16,
+      103
+    ],
+    "description": "Совместная работа с Bad Bunny. Массивные боковые элементы обрамляют сетку, а слои замши добавляют глубину цвету.",
+    "variants": [
+      {
+        "id": "v8_69",
+        "name": "Grey Three - Cloud White - Orbit Grey",
+        "tone": "grey",
+        "stock": {
+          "36": 1,
+          "37": 5,
+          "38": 0,
+          "39": 7,
+          "40": 5,
+          "41": 1,
+          "42": 0,
+          "43": 8,
+          "44": 4,
+          "45": 5,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/LC5290_b2b015_pdp_cd3d009c-a2a2-497e-9f8e-5b3b358d7c5d.jpg?v=1794428840&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/LC5290_b2b062_pdp_5ea69c3b-04c0-4083-8a18-2a73692f138a.jpg?v=1794428841&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/LC5290_b2b032_pdp_a035e4c9-9eb8-4163-b331-f135fd0c4551.jpg?v=1794428840&width=840"
+        ]
+      },
+      {
+        "id": "v8_132",
+        "name": "Simple Brown - Feather Grey - Sandy Pink",
+        "tone": "brown",
+        "stock": {
+          "36": 7,
+          "37": 3,
+          "38": 4,
+          "39": 4,
+          "40": 1,
+          "41": 0,
+          "42": 0,
+          "43": 4,
+          "44": 0,
+          "45": 7,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/LM5057_b2b042_pdp_d540d387-0e37-4f62-809f-0533676d9d77.jpg?v=1794428840&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/LM5057_b2b062_pdp_d4caf95d-fc4b-4bfb-af9b-1a361afa6c0a.jpg?v=1794428840&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/LM5057_b2b072_pdp_64527a81-772d-4b72-ab0e-b9d4bdfa1578.jpg?v=1794428840&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv012",
+    "model": "adidas x SATISFY Adizero Adios 9",
+    "brand": "adidas",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 129900,
+    "originalPrice": 129900,
+    "stars": [
+      1,
+      0,
+      3,
+      12,
+      165
+    ],
+    "description": "Вариант Adios от SATISFY с тонким верхом и низким гоночным профилем. Акценты вынесены к шнуровке и пятке.",
+    "variants": [
+      {
+        "id": "v8_166",
+        "name": "Brown - Pearl Metallic - Charcoal",
+        "tone": "brown",
+        "stock": {
+          "36": 0,
+          "37": 0,
+          "38": 4,
+          "39": 6,
+          "40": 0,
+          "41": 8,
+          "42": 5,
+          "43": 8,
+          "44": 6,
+          "45": 1,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/KH6682_b2b012_plp_aee23637-e802-4d3b-a5c5-fa478be38424.jpg?v=1793308666&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/KH6682_b2b192_pdp_1cd4bdda-d88a-4873-b420-eaab99848830.jpg?v=1793308666&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/KH6682_b2b062_pdp_1_bb839bc6-84ef-4257-bb60-05f611aefb15.jpg?v=1793308666&width=840"
+        ]
+      },
+      {
+        "id": "v8_167",
+        "name": "Wonder Blue - Pearl Metallic",
+        "tone": "blue",
+        "stock": {
+          "36": 4,
+          "37": 0,
+          "38": 0,
+          "39": 1,
+          "40": 3,
+          "41": 8,
+          "42": 1,
+          "43": 4,
+          "44": 0,
+          "45": 4,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/KH6679_b2b012_plp_36d4b6f9-2088-4279-8e50-f47225faa929.jpg?v=1793308665&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/KH6679_b2b192_pdp_5a19745a-366c-4ade-9a13-e81b2d29fe98.jpg?v=1793308665&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/KH6679_b2b062_pdp_3db98442-fa72-489b-ba19-6c2472f346b3.jpg?v=1793308665&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv019",
+    "model": "Pharrell Williams x Adidas Adistar Jellyfish",
+    "brand": "adidas",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 159900,
+    "originalPrice": 159900,
+    "stars": [
+      1,
+      3,
+      5,
+      20,
+      110
+    ],
+    "description": "Интерпретация Pharrell Williams с выступающими полупрозрачными деталями. Верх образует волнообразный контур вокруг стопы.",
+    "variants": [
+      {
+        "id": "v1_0",
+        "name": "Carbon/Core Black",
+        "tone": "black",
+        "stock": {
+          "36": 7,
+          "37": 1,
+          "38": 5,
+          "39": 3,
+          "40": 6,
+          "41": 0,
+          "42": 0,
+          "43": 0,
+          "44": 5,
+          "45": 2,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JELLYFISH-KJ3841-WB-1.jpg?v=1770201891&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JELLYFISH-KJ3841-WB-6.jpg?v=1770963164&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JELLYFISH-KJ3841-WB-2.jpg?v=1770963164&width=840"
+        ]
+      },
+      {
+        "id": "v1_9",
+        "name": "Auburn/Timber",
+        "tone": "brown",
+        "stock": {
+          "36": 6,
+          "37": 3,
+          "38": 0,
+          "39": 6,
+          "40": 1,
+          "41": 0,
+          "42": 6,
+          "43": 0,
+          "44": 5,
+          "45": 2,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JELLYFISH-KK2889-WB-2.jpg?v=1796324729&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JELLYFISH-KK2889-WB-7.jpg?v=1796324729&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ADIDAS-JELLYFISH-KK2889-WB-3.jpg?v=1796324729&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv022",
+    "model": "Gel-Cumulus 16",
+    "brand": "ASICS",
+    "category": "running",
+    "tag": "Hot",
+    "price": 71900,
+    "originalPrice": 71900,
+    "stars": [
+      1,
+      2,
+      2,
+      11,
+      107
+    ],
+    "description": "Мягкий воротник, открытые ячейки сетки и заметный переход от пятки к носку. Модель для комфортного повседневного ритма.",
+    "variants": [
+      {
+        "id": "v1_94",
+        "name": "White/Pure Silver",
+        "tone": "white",
+        "stock": {
+          "36": 2,
+          "37": 0,
+          "38": 1,
+          "39": 6,
+          "40": 0,
+          "41": 0,
+          "42": 3,
+          "43": 6,
+          "44": 7,
+          "45": 3,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Asics-NOV26-1203A888.101-EDIT.jpg?v=1794244500&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Asics-Gel-Cumulus16-IG-1.jpg?v=1794244558&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Asics-Gel-Cumulus16-IG-4.jpg?v=1794244558&width=840"
+        ]
+      },
+      {
+        "id": "v8_49",
+        "name": "Glacier Grey - Carbon",
+        "tone": "grey",
+        "stock": {
+          "36": 1,
+          "37": 7,
+          "38": 0,
+          "39": 6,
+          "40": 2,
+          "41": 0,
+          "42": 1,
+          "43": 0,
+          "44": 2,
+          "45": 8,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B072_020_SR_RT_GLB.jpg?v=1796164415&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B072_020_SB_TP_GLB.jpg?v=1796164415&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B072_020_SB_FR_GLB.jpg?v=1796164416&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv026",
+    "model": "GEL-NYC",
+    "brand": "ASICS",
+    "category": "lifestyle",
+    "tag": "Sale",
+    "price": 81900,
+    "originalPrice": 101900,
+    "stars": [
+      2,
+      1,
+      4,
+      20,
+      109
+    ],
+    "description": "Городской гибрид с многослойным верхом и массивной нижней частью. Цветовые блоки выделяют дуги на боковых панелях.",
+    "variants": [
+      {
+        "id": "v8_47",
+        "name": "Black Coffee - Sepia Brown",
+        "tone": "brown",
+        "stock": {
+          "36": 7,
+          "37": 0,
+          "38": 2,
+          "39": 0,
+          "40": 3,
+          "41": 4,
+          "42": 3,
+          "43": 7,
+          "44": 4,
+          "45": 0,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203A383_204_SR_RT_GLB.jpg?v=1796164415&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203A383_204_SB_TP_GLB.jpg?v=1796164415&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203A383_204_SB_FR_GLB.jpg?v=1796164415&width=840"
+        ]
+      },
+      {
+        "id": "v40_191",
+        "name": "Everglade/Light Sage",
+        "tone": "green",
+        "stock": {
+          "36": 7,
+          "37": 4,
+          "38": 0,
+          "39": 0,
+          "40": 2,
+          "41": 0,
+          "42": 6,
+          "43": 3,
+          "44": 1,
+          "45": 7,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-NYC-1203A383.304-WB-1.jpg?v=1790980574&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-NYC-1203A383.304-WB-6.jpg?v=1790980575&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-ASICS-NYC-1203A383.304-WB-2.jpg?v=1790980575&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv027",
+    "model": "ASICS x Dime GEL-SD LYTE",
+    "brand": "ASICS",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 97900,
+    "originalPrice": 97900,
+    "stars": [
+      0,
+      3,
+      5,
+      13,
+      158
+    ],
+    "description": "Коллаборация со скейт-брендом Dime. Низкая посадка и графичные вставки соединяют беговой архив с уличным стилем.",
+    "variants": [
+      {
+        "id": "v8_53",
+        "name": "Black - Carbon",
+        "tone": "black",
+        "stock": {
+          "36": 8,
+          "37": 5,
+          "38": 6,
+          "39": 0,
+          "40": 4,
+          "41": 0,
+          "42": 5,
+          "43": 0,
+          "44": 4,
+          "45": 2,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B167-001-1_c8ba743e-616f-4434-ad88-7b2a3e8d0e15.jpg?v=1795635160&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B167-001-2_x2400_592f2033-74bf-4925-bb2e-27f46f422049.jpg?v=1795635160&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B167-001-4_x2400_90d09f49-29a7-4a06-a3e4-4b96dd12278f.jpg?v=1795635160&width=840"
+        ]
+      },
+      {
+        "id": "v8_54",
+        "name": "Silver - White",
+        "tone": "grey",
+        "stock": {
+          "36": 3,
+          "37": 4,
+          "38": 6,
+          "39": 0,
+          "40": 8,
+          "41": 3,
+          "42": 0,
+          "43": 7,
+          "44": 6,
+          "45": 4,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B167-020-1_grande_69befe19-ef64-48ae-a787-84d623e553a7.jpg?v=1795635161&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B167-020-4_x2400_2fc25c2c-3b1c-4d16-947e-c2882cbf1cf0.jpg?v=1795635161&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B167-020-3_x2400_46007567-956b-404c-835e-99d953ee009f.jpg?v=1795635161&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv028",
+    "model": "ASICS x JICHOI Hypersync",
+    "brand": "ASICS",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 106900,
+    "originalPrice": 106900,
+    "stars": [
+      2,
+      1,
+      4,
+      11,
+      88
+    ],
+    "description": "В версии JICHOI тонкие линии боковины сходятся у пятки. Обтекаемая форма сочетается с мягкой структурой верха.",
+    "variants": [
+      {
+        "id": "v8_16",
+        "name": "Black",
+        "tone": "black",
+        "stock": {
+          "36": 2,
+          "37": 7,
+          "38": 0,
+          "39": 1,
+          "40": 8,
+          "41": 7,
+          "42": 0,
+          "43": 2,
+          "44": 1,
+          "45": 0,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B166_001_SR_RT_GLB_6b2087ee-1930-4156-9961-f7ce0a6ee000.jpg?v=1796332780&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B166_001_SB_FR_GLB_84064768-3022-4a00-b5c6-835aa04d702d.jpg?v=1796332779&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/f0ee9dc491d06fa0e7318117f6b45e55_be4755f2-fdee-4af5-9945-da79b034acb1.jpg?v=1796332780&width=840"
+        ]
+      },
+      {
+        "id": "v8_18",
+        "name": "Light Blue - Grey",
+        "tone": "blue",
+        "stock": {
+          "36": 6,
+          "37": 0,
+          "38": 0,
+          "39": 3,
+          "40": 6,
+          "41": 8,
+          "42": 5,
+          "43": 1,
+          "44": 5,
+          "45": 2,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B166_400_SR_RT_GLB_98bc0b96-b7f6-4e44-8563-5c2241f6ea90.jpg?v=1796332779&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/1203B166_400_SB_FR_GLB_f3988188-8a03-4313-88b0-e5330ab1f6d1.jpg?v=1796332779&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/82d5da33165e5080d5f8707eda9bd8e0_03b24dd6-6441-4728-afc6-aa3d61b62749.jpg?v=1796332779&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv030",
+    "model": "Chuck 70 GORE-TEX Hairy Suede",
+    "brand": "Converse",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 76900,
+    "originalPrice": 76900,
+    "stars": [
+      2,
+      3,
+      6,
+      19,
+      169
+    ],
+    "description": "Высокая версия Chuck 70 с ворсистой замшей и мембраной GORE-TEX. Широкий резиновый рант защищает нижний край верха.",
+    "variants": [
+      {
+        "id": "v8_102",
+        "name": "Rusted Bolt - Black",
+        "tone": "orange",
+        "stock": {
+          "36": 6,
+          "37": 3,
+          "38": 5,
+          "39": 5,
+          "40": 3,
+          "41": 0,
+          "42": 0,
+          "43": 6,
+          "44": 7,
+          "45": 0,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/CNA20525CCHUCK70ConverseGORE-TEXHAIRYSUEDERUSTEDBOLTRUSTEDBOLTBLACK.jpg?v=1794598953&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/CNA20525CCHUCK70ConverseGORE-TEXHAIRYSUEDERUSTEDBOLTRUSTEDBOLTBLACK1_862da0db-c9a0-4395-9fa2-cff95c44640a.jpg?v=1794598953&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/CNA20525CCHUCK70ConverseGORE-TEXHAIRYSUEDERUSTEDBOLTRUSTEDBOLTBLACK3.jpg?v=1794598953&width=840"
+        ]
+      },
+      {
+        "id": "v8_103",
+        "name": "Black",
+        "tone": "black",
+        "stock": {
+          "36": 3,
+          "37": 2,
+          "38": 0,
+          "39": 5,
+          "40": 6,
+          "41": 6,
+          "42": 7,
+          "43": 2,
+          "44": 0,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/CNA20526CConverseCHUCK70GORE-TEXHAIRYSUEDEBLACKBLACKBLACK.jpg?v=1794599312&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/CNA20526CConverseCHUCK70GORE-TEXHAIRYSUEDEBLACKBLACKBLACK1.jpg?v=1794599312&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/CNA20526CConverseCHUCK70GORE-TEXHAIRYSUEDEBLACKBLACKBLACK3.jpg?v=1794599312&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv033",
+    "model": "Converse x GOLF le FLEUR* Jogger",
+    "brand": "Converse",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 86900,
+    "originalPrice": 86900,
+    "stars": [
+      0,
+      1,
+      4,
+      20,
+      156
+    ],
+    "description": "GOLF le FLEUR* переосмысливает лёгкий джоггер. Насыщенная палитра подчёркивает вытянутую форму носка.",
+    "variants": [
+      {
+        "id": "v8_130",
+        "name": "Gaze - Yarrow",
+        "tone": "yellow",
+        "stock": {
+          "36": 0,
+          "37": 1,
+          "38": 0,
+          "39": 0,
+          "40": 5,
+          "41": 3,
+          "42": 7,
+          "43": 5,
+          "44": 6,
+          "45": 6,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/A21436C_A_107X1_3201b73f-8280-4993-8475-61e2aec7d284.jpg?v=1794428840&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/A21436C_E_08X1_57709806-9339-468f-8dc5-245bf2ed87aa.jpg?v=1794428839&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/A21436C_D_08X1_53a97898-bb58-4d41-811d-ab5791f2c5eb.jpg?v=1794428840&width=840"
+        ]
+      },
+      {
+        "id": "v8_131",
+        "name": "High Risk Red - Salsa",
+        "tone": "red",
+        "stock": {
+          "36": 1,
+          "37": 4,
+          "38": 6,
+          "39": 8,
+          "40": 5,
+          "41": 3,
+          "42": 0,
+          "43": 6,
+          "44": 5,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/A21434C_A_107X1_e9a71770-4bd6-4c0e-a3ae-ef63cc53f4e3.jpg?v=1794428841&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/A21434C_E_08X1_a19598b5-f618-4aec-bf9c-e1cce803728e.jpg?v=1794428840&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/A21434C_D_08X1_326c9864-dff8-4663-99f9-fe4255f87685.jpg?v=1794428840&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv034",
+    "model": "Converse x GOLF le FLEUR* Pro Leather",
+    "brand": "Converse",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 79900,
+    "originalPrice": 79900,
+    "stars": [
+      1,
+      3,
+      5,
+      22,
+      102
+    ],
+    "description": "Архивная баскетбольная пара в пастельных оттенках GOLF le FLEUR*. Звезда и шеврон выделены на боковой панели.",
+    "variants": [
+      {
+        "id": "v8_68",
+        "name": "Quarry - Pristine - Banana Crepe",
+        "tone": "grey",
+        "stock": {
+          "36": 5,
+          "37": 6,
+          "38": 0,
+          "39": 1,
+          "40": 8,
+          "41": 7,
+          "42": 2,
+          "43": 0,
+          "44": 8,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/tyler-the-creator-golf-le-fleur-converse-pro-leather-blue-a25131c-9.jpg?v=1794428840&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/tyler-the-creator-golf-le-fleur-converse-pro-leather-blue-a25131c-1.jpg?v=1794428839&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/tyler-the-creator-golf-le-fleur-converse-pro-leather-blue-a25131c-3.jpg?v=1794428840&width=840"
+        ]
+      },
+      {
+        "id": "v8_70",
+        "name": "Tendril - Blue Glow - Banana",
+        "tone": "green",
+        "stock": {
+          "36": 7,
+          "37": 0,
+          "38": 5,
+          "39": 4,
+          "40": 7,
+          "41": 2,
+          "42": 0,
+          "43": 0,
+          "44": 5,
+          "45": 3,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/tyler-the-creator-golf-le-fleur-converse-pro-leather-green-a25132c-7.jpg?v=1794428894&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/tyler-the-creator-golf-le-fleur-converse-pro-leather-green-a25132c-4.jpg?v=1794428894&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/tyler-the-creator-golf-le-fleur-converse-pro-leather-green-a25132c-3.jpg?v=1794428894&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv038",
+    "model": "Bondi 7",
+    "brand": "HOKA",
+    "category": "running",
+    "tag": "Hot",
+    "price": 87900,
+    "originalPrice": 87900,
+    "stars": [
+      2,
+      0,
+      3,
+      21,
+      75
+    ],
+    "description": "Высокий слой пены, закруглённый носок и мягкая зона вокруг лодыжки для длинных прогулок и лёгкого бега.",
+    "variants": [
+      {
+        "id": "v1_19",
+        "name": "Oat Milk/Oat Milk",
+        "tone": "cream",
+        "stock": {
+          "36": 0,
+          "37": 2,
+          "38": 4,
+          "39": 1,
+          "40": 7,
+          "41": 4,
+          "42": 0,
+          "43": 3,
+          "44": 0,
+          "45": 2,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-BONDI7-1110519-OKT-WB-1.jpg?v=1787159872&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-BONDI7-1110519-OKT-WB-6.jpg?v=1787159872&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-BONDI7-1110519-OKT-WB-2.jpg?v=1787159872&width=840"
+        ]
+      },
+      {
+        "id": "v40_95",
+        "name": "Black/White",
+        "tone": "black",
+        "stock": {
+          "36": 2,
+          "37": 6,
+          "38": 0,
+          "39": 3,
+          "40": 6,
+          "41": 7,
+          "42": 7,
+          "43": 0,
+          "44": 5,
+          "45": 1,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-Bondi7-Black-White-1110518-BWHT-WB-1.jpg?v=1772137954&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-Bondi7-Black-White-1110518-BWHT-WB-1-2.jpg?v=1772211391&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-Bondi7-Black-White-1110518-BWHT-WB-2.jpg?v=1772211391&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv041",
+    "model": "Mach Remastered",
+    "brand": "HOKA",
+    "category": "running",
+    "tag": "Sale",
+    "price": 87900,
+    "originalPrice": 102900,
+    "stars": [
+      2,
+      1,
+      5,
+      9,
+      56
+    ],
+    "description": "Лёгкий сетчатый верх на плавно изогнутой подошве. Обновлённая версия Mach с выраженной линией переката.",
+    "variants": [
+      {
+        "id": "v1_208",
+        "name": "Eggshell/Asphalt Grey",
+        "tone": "cream",
+        "stock": {
+          "36": 4,
+          "37": 3,
+          "38": 3,
+          "39": 5,
+          "40": 2,
+          "41": 0,
+          "42": 8,
+          "43": 0,
+          "44": 6,
+          "45": 0,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Hoka-MachRemastered-1176250-EHL-WB-1.jpg?v=1778512208&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Hoka-MachRemastered-1176250-EHL-WB-6.jpg?v=1778512209&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Hoka-MachRemastered-1176250-EHL-WB-3.jpg?v=1778512209&width=840"
+        ]
+      },
+      {
+        "id": "v40_84",
+        "name": "Frost/Cosmic Grey",
+        "tone": "blue",
+        "stock": {
+          "36": 6,
+          "37": 8,
+          "38": 2,
+          "39": 6,
+          "40": 0,
+          "41": 1,
+          "42": 4,
+          "43": 0,
+          "44": 0,
+          "45": 3,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MACH-1176251-FCG-WB-1.jpg?v=1775667461&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MACH-1176251-FCG-WB-6.jpg?v=1775667477&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MACH-1176251-FCG-WB-2.jpg?v=1775667477&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv042",
+    "model": "Mafate 2 OG",
+    "brand": "HOKA",
+    "category": "running",
+    "tag": "New",
+    "price": 93900,
+    "originalPrice": 93900,
+    "stars": [
+      0,
+      0,
+      2,
+      9,
+      142
+    ],
+    "description": "Архивная трейловая конструкция с глубоким протектором и усиленными боковинами. Яркий силуэт для пересечённой местности.",
+    "variants": [
+      {
+        "id": "v1_178",
+        "name": "Hoka Citrus/Black",
+        "tone": "yellow",
+        "stock": {
+          "36": 6,
+          "37": 5,
+          "38": 2,
+          "39": 8,
+          "40": 6,
+          "41": 8,
+          "42": 0,
+          "43": 3,
+          "44": 8,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE2-1176646-HKC-WB-1.jpg?v=1787860333&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE2-1176646-HKC-WB-6.jpg?v=1787860333&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE2-1176646-HKC-WB-2.jpg?v=1787860333&width=840"
+        ]
+      },
+      {
+        "id": "v40_8",
+        "name": "Black/Black",
+        "tone": "black",
+        "stock": {
+          "36": 8,
+          "37": 5,
+          "38": 0,
+          "39": 4,
+          "40": 0,
+          "41": 4,
+          "42": 0,
+          "43": 6,
+          "44": 4,
+          "45": 2,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE2-1176646-BBLC-WB-1.jpg?v=1788467272&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE2-1176646-BBLC-WB-6.jpg?v=1788467274&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE2-1176646-BBLC-WB-2.jpg?v=1788467272&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv043",
+    "model": "Mafate Speed 2",
+    "brand": "HOKA",
+    "category": "running",
+    "tag": "Hot",
+    "price": 104900,
+    "originalPrice": 104900,
+    "stars": [
+      2,
+      1,
+      5,
+      13,
+      131
+    ],
+    "description": "Высокая амортизирующая платформа и рельефный низ для неровных маршрутов. Накладки защищают сетку у носка.",
+    "variants": [
+      {
+        "id": "v1_74",
+        "name": "Antique Olive/Carbon Black",
+        "tone": "green",
+        "stock": {
+          "36": 0,
+          "37": 8,
+          "38": 8,
+          "39": 0,
+          "40": 1,
+          "41": 6,
+          "42": 5,
+          "43": 5,
+          "44": 6,
+          "45": 5,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/HokaUMafateSpeed2SneakerPoliticsWHites1.jpg?v=1792619569&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/DSC_6455.jpg?v=1792619579&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/HokaUMafateSpeed2SneakerPoliticsWHites5.jpg?v=1792619569&width=840"
+        ]
+      },
+      {
+        "id": "v40_46",
+        "name": "Asphalt Grey/Walnut",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 1,
+          "38": 0,
+          "39": 2,
+          "40": 7,
+          "41": 3,
+          "42": 8,
+          "43": 4,
+          "44": 6,
+          "45": 3,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE-1126851-AYW-WB-2.jpg?v=1772140567&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE-1126851-AYW-WB-7.jpg?v=1772211484&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-MAFATE-1126851-AYW-WB-3.jpg?v=1772211484&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv046",
+    "model": "Speedgoat 2",
+    "brand": "HOKA",
+    "category": "running",
+    "tag": "Sale",
+    "price": 91900,
+    "originalPrice": 116900,
+    "stars": [
+      0,
+      2,
+      5,
+      21,
+      151
+    ],
+    "description": "Широкая передняя часть и цепкий протектор. Линия подошвы приподнимается к носку для плавного выхода из шага.",
+    "variants": [
+      {
+        "id": "v40_73",
+        "name": "Sour Lemon/Black",
+        "tone": "yellow",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 3,
+          "39": 4,
+          "40": 4,
+          "41": 4,
+          "42": 0,
+          "43": 0,
+          "44": 6,
+          "45": 1,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-SPEEDGOAT-1162710-SRLM-WB-1.jpg?v=1765423151&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-SPEEDGOAT-1162710-SRLM-WB-6.jpg?v=1765423151&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-SPEEDGOAT-1162710-SRLM-WB-2.jpg?v=1765423151&width=840"
+        ]
+      },
+      {
+        "id": "v40_100",
+        "name": "Black/Asphalt Grey",
+        "tone": "black",
+        "stock": {
+          "36": 6,
+          "37": 4,
+          "38": 3,
+          "39": 7,
+          "40": 5,
+          "41": 4,
+          "42": 0,
+          "43": 0,
+          "44": 6,
+          "45": 5,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-SPEEDGOAT2-1162710-BHLT-WB-1.jpg?v=1772664318&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-SPEEDGOAT2-1162710-BHLT-WB-6.jpg?v=1772837042&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-HOKA-SPEEDGOAT2-1162710-BHLT-WB-2.jpg?v=1772837042&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv049",
+    "model": "HOKA x Marni Clifton",
+    "brand": "HOKA",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 188900,
+    "originalPrice": 188900,
+    "stars": [
+      2,
+      2,
+      3,
+      22,
+      95
+    ],
+    "description": "Коллаборация Marni строится на округлой форме Clifton. Крупные панели почти полностью закрывают шнуровку.",
+    "variants": [
+      {
+        "id": "v8_114",
+        "name": "Orange",
+        "tone": "orange",
+        "stock": {
+          "36": 0,
+          "37": 0,
+          "38": 5,
+          "39": 2,
+          "40": 5,
+          "41": 0,
+          "42": 5,
+          "43": 3,
+          "44": 1,
+          "45": 8,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/ALMS000200_XH003_00R35_F.jpg?v=1794517053&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/ALMS000200_XH003_00R35_E.jpg?v=1794517053&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/ALMS000200_XH003_00R35_B.jpg?v=1794517053&width=840"
+        ]
+      },
+      {
+        "id": "v8_115",
+        "name": "White",
+        "tone": "white",
+        "stock": {
+          "36": 5,
+          "37": 7,
+          "38": 6,
+          "39": 5,
+          "40": 0,
+          "41": 7,
+          "42": 6,
+          "43": 3,
+          "44": 0,
+          "45": 0,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/ALMS000200_XH003_00W01_F.jpg?v=1794517052&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/ALMS000200_XH003_00W01_E.jpg?v=1794517052&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/ALMS000200_XH003_00W01_B.jpg?v=1794517052&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv052",
+    "model": "Air Jordan 1 Low SE",
+    "brand": "Jordan",
+    "category": "basketball",
+    "tag": "Sale",
+    "price": 86900,
+    "originalPrice": 111900,
+    "stars": [
+      1,
+      3,
+      4,
+      10,
+      129
+    ],
+    "description": "Специальное издание низких Jordan 1 с контрастной отделкой, перфорированным мыском и вышивкой Wings на пятке.",
+    "variants": [
+      {
+        "id": "v1_7",
+        "name": "Black/Team Red",
+        "tone": "black",
+        "stock": {
+          "36": 4,
+          "37": 0,
+          "38": 0,
+          "39": 5,
+          "40": 6,
+          "41": 0,
+          "42": 3,
+          "43": 3,
+          "44": 4,
+          "45": 5,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ5490-007_PHSLH000-2000.jpg?v=1790712978&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ5490-007_PHCFH001-2000.jpg?v=1790712978&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ5490-007_PHSRH001-2000.jpg?v=1790712978&width=840"
+        ]
+      },
+      {
+        "id": "v40_173",
+        "name": "Lime Blast/Anthracite",
+        "tone": "green",
+        "stock": {
+          "36": 6,
+          "37": 0,
+          "38": 7,
+          "39": 0,
+          "40": 7,
+          "41": 0,
+          "42": 6,
+          "43": 7,
+          "44": 4,
+          "45": 2,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IV6501-337_PHSLH000-2000.jpg?v=1788886783&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IV6501-337_PHCFH001-2000.jpg?v=1788886783&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IV6501-337_PHSRH001-2000.jpg?v=1788886783&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv053",
+    "model": "Air Jordan 1 Mid SE",
+    "brand": "Jordan",
+    "category": "basketball",
+    "tag": "New",
+    "price": 92900,
+    "originalPrice": 92900,
+    "stars": [
+      1,
+      3,
+      4,
+      22,
+      82
+    ],
+    "description": "Средняя высота воротника, мягкая подкладка и выразительная цветовая блокировка. Логотип Wings расположен у щиколотки.",
+    "variants": [
+      {
+        "id": "v1_34",
+        "name": "Rust Pink/Black",
+        "tone": "pink",
+        "stock": {
+          "36": 6,
+          "37": 4,
+          "38": 6,
+          "39": 0,
+          "40": 0,
+          "41": 6,
+          "42": 7,
+          "43": 1,
+          "44": 3,
+          "45": 0,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_JA5803-632_PHSLH000-2000.jpg?v=1793305091&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_JA5803-632_PHCFH001-2000.jpg?v=1793305091&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_JA5803-632_PHSRH001-2000.jpg?v=1793305092&width=840"
+        ]
+      },
+      {
+        "id": "v40_66",
+        "name": "Metallic Gold/Black",
+        "tone": "gold",
+        "stock": {
+          "36": 0,
+          "37": 3,
+          "38": 0,
+          "39": 1,
+          "40": 6,
+          "41": 2,
+          "42": 8,
+          "43": 5,
+          "44": 6,
+          "45": 0,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_DC1419-700_PHSLH000-2000.jpg?v=1791310493&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_DC1419-700_PHCFH001-2000.jpg?v=1791310494&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_DC1419-700_PHSRH001-2000.jpg?v=1791310493&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv055",
+    "model": "1000",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 81900,
+    "originalPrice": 81900,
+    "stars": [
+      0,
+      2,
+      2,
+      21,
+      95
+    ],
+    "description": "Волнистые панели перекрывают сетку, повторяя контур скульптурной подошвы. Возвращение дизайна конца девяностых.",
+    "variants": [
+      {
+        "id": "v10_17",
+        "name": "Black/White/Silver Metallic",
+        "tone": "black",
+        "stock": {
+          "36": 2,
+          "37": 2,
+          "38": 6,
+          "39": 0,
+          "40": 4,
+          "41": 2,
+          "42": 0,
+          "43": 7,
+          "44": 7,
+          "45": 0,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1000---Black-White-Silver-Metallic-M1000LNY-12-20-24-Feature-JP.jpg?v=1735073647&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1000---Black-White-Silver-Metallic-M1000LNY-12-20-24-Feature-JP-4.jpg?v=1735073647&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1000---Black-White-Silver-Metallic-M1000LNY-12-20-24-Feature-JP-5.jpg?v=1735073647&width=840"
+        ]
+      },
+      {
+        "id": "v10_18",
+        "name": "Dark Olivine/Magnet",
+        "tone": "green",
+        "stock": {
+          "36": 3,
+          "37": 8,
+          "38": 0,
+          "39": 0,
+          "40": 0,
+          "41": 4,
+          "42": 7,
+          "43": 2,
+          "44": 4,
+          "45": 6,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1000---Dark-OlivineMagnet-M1000EA-12-20-24-Feature-JP.jpg?v=1735073670&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1000---Dark-OlivineMagnet-M1000EA-12-20-24-Feature-JP-4.jpg?v=1735073670&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1000---Dark-OlivineMagnet-M1000EA-12-20-24-Feature-JP-5.jpg?v=1735073670&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv057",
+    "model": "1906",
+    "brand": "New Balance",
+    "category": "running",
+    "tag": "Sale",
+    "price": 75900,
+    "originalPrice": 90900,
+    "stars": [
+      1,
+      0,
+      2,
+      17,
+      147
+    ],
+    "description": "Техническая сетка с боковыми перемычками и пластиковым каркасом у пятки. Дизайн отсылает к шоссейным моделям нулевых.",
+    "variants": [
+      {
+        "id": "v10_55",
+        "name": "Black/Silver Metallic/Crimson",
+        "tone": "black",
+        "stock": {
+          "36": 7,
+          "37": 0,
+          "38": 0,
+          "39": 0,
+          "40": 8,
+          "41": 1,
+          "42": 6,
+          "43": 6,
+          "44": 1,
+          "45": 5,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906---Black-silver-Metallic-crimson-M1906DF-12-24-23-Feature-VR.jpg?v=1703800978&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906---Black-silver-Metallic-crimson-M1906DF-12-24-23-Feature-VR-5.jpg?v=1703800978&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906---Black-silver-Metallic-crimson-M1906DF-12-24-23-Feature-VR-4.jpg?v=1703800978&width=840"
+        ]
+      },
+      {
+        "id": "v10_56",
+        "name": "Pale Moss/Ambient Light",
+        "tone": "green",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 7,
+          "39": 7,
+          "40": 5,
+          "41": 7,
+          "42": 3,
+          "43": 0,
+          "44": 2,
+          "45": 1,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906---Pale-Moss-Ambient-Light-M1906NK-07-16-24-Feature-KN-GRAYBG_612b5504-8c39-4045-9097-dafd01511d6b.jpg?v=1788239942&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906---Pale-Moss-Ambient-Light-M1906NK-07-16-24-Feature-KN-4-GRAYBG_82227741-5508-49d0-9c8e-0d92e541256a.jpg?v=1788239950&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906---Pale-Moss-Ambient-Light-M1906NK-07-16-24-Feature-KN-5-GRAYBG_9bad4dca-86a9-4665-b70f-fc8621cfa88e.jpg?v=1788239955&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv059",
+    "model": "1906A",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 96900,
+    "originalPrice": 96900,
+    "stars": [
+      0,
+      3,
+      5,
+      13,
+      164
+    ],
+    "description": "Нарочито смещённые накладки и открытые края панелей придают силуэту эффект деконструкции.",
+    "variants": [
+      {
+        "id": "v10_73",
+        "name": "Black/Dragon Berry/White",
+        "tone": "black",
+        "stock": {
+          "36": 0,
+          "37": 8,
+          "38": 0,
+          "39": 0,
+          "40": 1,
+          "41": 3,
+          "42": 3,
+          "43": 7,
+          "44": 4,
+          "45": 3,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906A---Black-Dragon-Berry-White--U1906AD-08-14-25-Feature-JA.jpg?v=1755817558&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906A---Black-Dragon-Berry-White--U1906AD-08-14-25-Feature-JA-5.jpg?v=1755817558&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906A---Black-Dragon-Berry-White--U1906AD-08-14-25-Feature-JA-4.jpg?v=1755817558&width=840"
+        ]
+      },
+      {
+        "id": "v10_74",
+        "name": "Great Plains/Slate Grey/Incense",
+        "tone": "brown",
+        "stock": {
+          "36": 4,
+          "37": 3,
+          "38": 4,
+          "39": 0,
+          "40": 6,
+          "41": 5,
+          "42": 0,
+          "43": 0,
+          "44": 6,
+          "45": 5,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906A---Great-Plains-Slate-Grey-Incense-U1906AA-12-20-24-Feature-JP.jpg?v=1735073576&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906A---Great-Plains-Slate-Grey-Incense-U1906AA-12-20-24-Feature-JP-4.jpg?v=1735073576&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906A---Great-Plains-Slate-Grey-Incense-U1906AA-12-20-24-Feature-JP-5.jpg?v=1735073576&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv064",
+    "model": "1906R",
+    "brand": "New Balance",
+    "category": "running",
+    "tag": "Sale",
+    "price": 83900,
+    "originalPrice": 98900,
+    "stars": [
+      2,
+      0,
+      3,
+      15,
+      122
+    ],
+    "description": "Боковые элементы связаны со шнуровкой через логотип N. Снизу хорошо заметны отдельные амортизирующие блоки пятки.",
+    "variants": [
+      {
+        "id": "v10_96",
+        "name": "Angora/Blue Laguna/Orb Pink",
+        "tone": "cream",
+        "stock": {
+          "36": 0,
+          "37": 5,
+          "38": 2,
+          "39": 0,
+          "40": 7,
+          "41": 8,
+          "42": 4,
+          "43": 4,
+          "44": 0,
+          "45": 8,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906R---Angora-Blue-Laguna-Orb-Pink-M1906NC-12-24-23-Feature-VR.jpg?v=1703801027&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906R---Angora-Blue-Laguna-Orb-Pink-M1906NC-12-24-23-Feature-VR-5.jpg?v=1703801027&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/1906R---Angora-Blue-Laguna-Orb-Pink-M1906NC-12-24-23-Feature-VR-4.jpg?v=1703801027&width=840"
+        ]
+      },
+      {
+        "id": "v10_97",
+        "name": "Arid Stone/Permafrost/Silver Metallic",
+        "tone": "brown",
+        "stock": {
+          "36": 3,
+          "37": 8,
+          "38": 8,
+          "39": 4,
+          "40": 8,
+          "41": 0,
+          "42": 0,
+          "43": 5,
+          "44": 0,
+          "45": 8,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/untitled---09-17-25---Feature--DV-7_4c76dc04-414d-48d2-b726-c5f13dc6b4e1.jpg?v=1758823733&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/untitled---09-17-25---Feature--DV-8_b5287574-a35e-4820-b6a8-7d3b57e7aa5c.jpg?v=1761580724&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/untitled---09-17-25---Feature--DV-10_a7d1184b-d3d8-4329-ab38-fbc5372fa343.jpg?v=1761580724&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv065",
+    "model": "2002R",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 78900,
+    "originalPrice": 78900,
+    "stars": [
+      2,
+      3,
+      4,
+      18,
+      144
+    ],
+    "description": "Замша и сетка чередуются на верхней части, а мягкий язычок распределяет давление шнурков по подъёму.",
+    "variants": [
+      {
+        "id": "v10_121",
+        "name": "Black",
+        "tone": "black",
+        "stock": {
+          "36": 1,
+          "37": 7,
+          "38": 0,
+          "39": 8,
+          "40": 8,
+          "41": 1,
+          "42": 0,
+          "43": 5,
+          "44": 1,
+          "45": 5,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-2002R---Black-M2002RLD---11-28-2021---01.jpg?v=1638296078&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-2002R---Black-M2002RLD---11-28-2021---01-2.jpg?v=1638296078&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-2002R---Black-M2002RLD---11-28-2021---01-3.jpg?v=1638296078&width=840"
+        ]
+      },
+      {
+        "id": "v10_122",
+        "name": "Black/Phantom/Gunmetal",
+        "tone": "grey",
+        "stock": {
+          "36": 8,
+          "37": 3,
+          "38": 3,
+          "39": 0,
+          "40": 7,
+          "41": 0,
+          "42": 6,
+          "43": 3,
+          "44": 4,
+          "45": 6,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/New-Balance-2002---Black-Gunmetal-M2002RBK-05-18-23-Feature-JP.jpg?v=1684450687&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/New-Balance-2002---Black-Gunmetal-M2002RBK-05-18-23-Feature-JP-6.jpg?v=1684450687&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/New-Balance-2002---Black-Gunmetal-M2002RBK-05-18-23-Feature-JP-7.jpg?v=1684450687&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv070",
+    "model": "204L",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 72900,
+    "originalPrice": 72900,
+    "stars": [
+      0,
+      2,
+      4,
+      9,
+      144
+    ],
+    "description": "Тонкая подошва и невысокий носок напоминают винтажные беговые пары. Сложная строчка подчёркивает небольшие панели.",
+    "variants": [
+      {
+        "id": "v10_149",
+        "name": "Cortado/Stone Pink",
+        "tone": "brown",
+        "stock": {
+          "36": 6,
+          "37": 3,
+          "38": 7,
+          "39": 3,
+          "40": 8,
+          "41": 0,
+          "42": 0,
+          "43": 6,
+          "44": 6,
+          "45": 0,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/204L---Cortado-Stone-Pink-U204L273---02-12-26---Feature--RV-5-GRAYBG_80e7eb19-5f9a-42c3-be40-0054b2167045.jpg?v=1788239228&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/204L---Cortado-Stone-Pink-U204L273---02-12-26---Feature--RV-6-GRAYBG_3145635e-00cd-4057-bae8-dd36bfe893d3.jpg?v=1788239228&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/204L---Cortado-Stone-Pink-U204L273---02-12-26---Feature--RV-7-GRAYBG_096ebe64-6382-47ed-b76a-5d01e5c51f36.jpg?v=1788239228&width=840"
+        ]
+      },
+      {
+        "id": "v10_150",
+        "name": "Timberwolf/Linen",
+        "tone": "grey",
+        "stock": {
+          "36": 8,
+          "37": 5,
+          "38": 2,
+          "39": 0,
+          "40": 6,
+          "41": 0,
+          "42": 0,
+          "43": 5,
+          "44": 7,
+          "45": 6,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/204L---Timberwolf-Linen-U204LMMC---08-18-25---Feature--KN.jpg?v=1755797041&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/204L---Timberwolf-Linen-U204LMMC---08-18-25---Feature--KN-4.jpg?v=1755797013&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/204L---Timberwolf-Linen-U204LMMC---08-18-25---Feature--KN-5.jpg?v=1755797014&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv071",
+    "model": "327",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Sale",
+    "price": 65900,
+    "originalPrice": 80900,
+    "stars": [
+      2,
+      3,
+      3,
+      12,
+      110
+    ],
+    "description": "Асимметричный силуэт с крупной буквой N на внешней стороне. Рельефные выступы протектора заходят на пятку.",
+    "variants": [
+      {
+        "id": "v10_174",
+        "name": "Black/Muted Gold",
+        "tone": "gold",
+        "stock": {
+          "36": 3,
+          "37": 0,
+          "38": 1,
+          "39": 2,
+          "40": 0,
+          "41": 0,
+          "42": 7,
+          "43": 7,
+          "44": 5,
+          "45": 6,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-327-Black-Muted-Gold-MS327HN1-09-05-21-FEATURE01.jpg?v=1630875720&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-327-Black-Muted-Gold-MS327HN1-09-05-21-FEATURE03.jpg?v=1630875720&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-327-Black-Muted-Gold-MS327HN1-09-05-21-FEATURE04.jpg?v=1630875719&width=840"
+        ]
+      },
+      {
+        "id": "v10_175",
+        "name": "Black/Sporty Pink",
+        "tone": "pink",
+        "stock": {
+          "36": 7,
+          "37": 0,
+          "38": 5,
+          "39": 0,
+          "40": 4,
+          "41": 8,
+          "42": 5,
+          "43": 0,
+          "44": 5,
+          "45": 3,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-327---Black-Sporty-Pink-MS327WR1-1.jpg?v=1648842007&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-327---Black-Sporty-Pink-MS327WR1-2.jpg?v=1648842007&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/products/New-Balance-327---Black-Sporty-Pink-MS327WR1-3.jpg?v=1648842007&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv073",
+    "model": "475",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 69900,
+    "originalPrice": 69900,
+    "stars": [
+      1,
+      0,
+      2,
+      22,
+      140
+    ],
+    "description": "Вытянутый силуэт с двухслойным боковым логотипом. Замшевые вставки отделяют сетку от контрастного ранта.",
+    "variants": [
+      {
+        "id": "v10_207",
+        "name": "Quarry Blue",
+        "tone": "blue",
+        "stock": {
+          "36": 7,
+          "37": 8,
+          "38": 0,
+          "39": 0,
+          "40": 5,
+          "41": 0,
+          "42": 8,
+          "43": 8,
+          "44": 1,
+          "45": 5,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/475---Quarry-Blue---M475VTG-10-22-24-Feature-JM.jpg?v=1729896252&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/475---Quarry-Blue---M475VTG-10-22-24-Feature-JM-4.jpg?v=1729896251&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/475---Quarry-Blue---M475VTG-10-22-24-Feature-JM-5.jpg?v=1729896251&width=840"
+        ]
+      },
+      {
+        "id": "v10_208",
+        "name": "Sea Salt/Castlerock",
+        "tone": "cream",
+        "stock": {
+          "36": 0,
+          "37": 1,
+          "38": 3,
+          "39": 0,
+          "40": 7,
+          "41": 1,
+          "42": 0,
+          "43": 8,
+          "44": 8,
+          "45": 2,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/475---Sea-Salt-Castlerock-M475VTA---11-10-24---Feature--VR.jpg?v=1731694880&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/475---Sea-Salt-Castlerock-M475VTA---11-10-24---Feature--VR-5.jpg?v=1731694880&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/475---Sea-Salt-Castlerock-M475VTA---11-10-24---Feature--VR-4.jpg?v=1731694880&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv075",
+    "model": "530",
+    "brand": "New Balance",
+    "category": "running",
+    "tag": "Sale",
+    "price": 61900,
+    "originalPrice": 81900,
+    "stars": [
+      2,
+      0,
+      4,
+      9,
+      63
+    ],
+    "description": "Лёгкая сетка, металлические акценты и сегментированное основание ABZORB. Удобная пара для прогулок в тёплую погоду.",
+    "variants": [
+      {
+        "id": "v10_221",
+        "name": "Bisque/Earth Shadow",
+        "tone": "cream",
+        "stock": {
+          "36": 0,
+          "37": 3,
+          "38": 7,
+          "39": 0,
+          "40": 8,
+          "41": 3,
+          "42": 0,
+          "43": 4,
+          "44": 7,
+          "45": 5,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/530---Bisque-Earth-Shadow-U530SUA-10-02-25-Feature-JA-GRAYBG_bf445e7e-34a1-46c1-9a3b-00e80c40020a.jpg?v=1788239360&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/530---Bisque-Earth-Shadow-U530SUA-10-02-25-Feature-JA-4-GRAYBG_9a7348c3-780d-491d-a3d5-8e9d1c02623a.jpg?v=1788239360&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/530---Bisque-Earth-Shadow-U530SUA-10-02-25-Feature-JA-5-GRAYBG_04cb456f-cf26-4ea5-8d4c-d33ac397f75a.jpg?v=1788239361&width=840"
+        ]
+      },
+      {
+        "id": "v10_222",
+        "name": "Gold Metallic/Linen",
+        "tone": "gold",
+        "stock": {
+          "36": 6,
+          "37": 6,
+          "38": 3,
+          "39": 2,
+          "40": 4,
+          "41": 4,
+          "42": 0,
+          "43": 0,
+          "44": 7,
+          "45": 2,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/530-GoldMetallic-Linen-U5301Z-8-GRAYBG_f4cdfdc3-a05e-4a1d-b4f4-03522a3eb2d5.jpg?v=1788239214&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/530-GoldMetallic-Linen-U5301Z-9-GRAYBG_9cf45597-4cbf-471d-a2a7-0438a6d582b6.jpg?v=1788239214&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/530-GoldMetallic-Linen-U5301Z-10-GRAYBG_206bb33e-a9ac-4e8c-8a54-48833b162a81.jpg?v=1788239214&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv076",
+    "model": "550",
+    "brand": "New Balance",
+    "category": "basketball",
+    "tag": "New",
+    "price": 72900,
+    "originalPrice": 72900,
+    "stars": [
+      0,
+      3,
+      5,
+      15,
+      56
+    ],
+    "description": "Баскетбольный силуэт с плотной кожей, перфорированной боковиной и небольшой объёмной буквой N.",
+    "variants": [
+      {
+        "id": "v10_231",
+        "name": "Black/White/Grey Matter",
+        "tone": "black",
+        "stock": {
+          "36": 2,
+          "37": 0,
+          "38": 6,
+          "39": 6,
+          "40": 5,
+          "41": 3,
+          "42": 0,
+          "43": 0,
+          "44": 4,
+          "45": 2,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/550---Black-BB550PRA-11-15-23-Feature-VR-GRAYBG_925dac28-d0a4-49eb-a211-6e606390fdfd.jpg?v=1788240902&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/550---Black-BB550PRA-11-15-23-Feature-VR-5-GRAYBG_aef4ba11-4b4f-4e4e-9abb-5881cf4ff50f.jpg?v=1788240903&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/550---Black-BB550PRA-11-15-23-Feature-VR-4-GRAYBG_c6154880-a8c3-4c91-808c-96e1459f0b73.jpg?v=1788240903&width=840"
+        ]
+      },
+      {
+        "id": "v10_232",
+        "name": "Magnet Hemp",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 1,
+          "38": 1,
+          "39": 4,
+          "40": 0,
+          "41": 1,
+          "42": 7,
+          "43": 7,
+          "44": 7,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/New-Balance-550---Magnet-BB550MDB-05-05-23-Feature-DV-KN.jpg?v=1683406688&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/New-Balance-550---Magnet-BB550MDB-05-05-23-Feature-DV-4.jpg?v=1683406688&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/New-Balance-550---Magnet-BB550MDB-05-05-23-Feature-DV-5.jpg?v=1683406688&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv078",
+    "model": "ABZORB 2000",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 99900,
+    "originalPrice": 99900,
+    "stars": [
+      0,
+      1,
+      5,
+      16,
+      88
+    ],
+    "description": "Полупрозрачные элементы амортизации проходят вдоль всей стопы. Гладкий верх оставляет подошву главным акцентом.",
+    "variants": [
+      {
+        "id": "v10_114",
+        "name": "Pink Heat/Shadow Red",
+        "tone": "pink",
+        "stock": {
+          "36": 0,
+          "37": 1,
+          "38": 2,
+          "39": 7,
+          "40": 0,
+          "41": 7,
+          "42": 0,
+          "43": 3,
+          "44": 3,
+          "45": 2,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/2000-PinkHeat-ShadowRed-U200082I-8_4ec7bb8f-894b-4ffa-b92a-1480cce1f3dd.jpg?v=1793287255&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/2000-PinkHeat-ShadowRed-U200082I-10_af4d1b0d-9eab-43fd-9db3-541496babd02.jpg?v=1793287255&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/2000-PinkHeat-ShadowRed-U200082I-12_5246c36e-50b1-450a-b870-5eeb777556ac.jpg?v=1793287256&width=840"
+        ]
+      },
+      {
+        "id": "v10_115",
+        "name": "Silver Metallic/Orb Pink",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 3,
+          "38": 0,
+          "39": 2,
+          "40": 5,
+          "41": 8,
+          "42": 5,
+          "43": 0,
+          "44": 2,
+          "45": 3,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/2000-SilverMetallic-OrbPink-U20004H3-8.jpg?v=1775241364&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/2000-SilverMetallic-OrbPink-U20004H3-9.jpg?v=1775241364&width=840",
+          "https://cdn.shopify.com/s/files/1/0408/9909/files/2000-SilverMetallic-OrbPink-U20004H3-10.jpg?v=1775241364&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv084",
+    "model": "Made in UK 991v2",
+    "brand": "New Balance",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 144900,
+    "originalPrice": 144900,
+    "stars": [
+      2,
+      3,
+      3,
+      8,
+      166
+    ],
+    "description": "Версия Made in UK с аккуратной замшевой окантовкой и компактной посадкой. Обновлённая геометрия классической 991.",
+    "variants": [
+      {
+        "id": "v1_121",
+        "name": "Walnut/Shitake",
+        "tone": "brown",
+        "stock": {
+          "36": 0,
+          "37": 5,
+          "38": 4,
+          "39": 3,
+          "40": 1,
+          "41": 3,
+          "42": 1,
+          "43": 0,
+          "44": 8,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-991V2-U991WL2-WB-EDIT-2.jpg?v=1794338077&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-991V2-U991WL2-WB-EDIT-7.jpg?v=1794338077&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-991V2-U991WL2-WB-EDIT-3.jpg?v=1794338077&width=840"
+        ]
+      },
+      {
+        "id": "v40_150",
+        "name": "Turbulence/India Ink",
+        "tone": "grey",
+        "stock": {
+          "36": 3,
+          "37": 3,
+          "38": 0,
+          "39": 7,
+          "40": 2,
+          "41": 6,
+          "42": 2,
+          "43": 7,
+          "44": 5,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-991V2-U991EC2-WB-EDIT-2.jpg?v=1794337766&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-991V2-U991EC2-WB-EDIT-7.jpg?v=1794337766&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-991V2-U991EC2-WB-EDIT-3.jpg?v=1794337767&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv085",
+    "model": "Made in USA 992",
+    "brand": "New Balance",
+    "category": "limited",
+    "tag": "Limited",
+    "price": 148900,
+    "originalPrice": 148900,
+    "stars": [
+      0,
+      3,
+      2,
+      10,
+      127
+    ],
+    "description": "Серия Made in USA с сочетанием ворсистой замши и сетки. Под пяткой выделяется характерная цветная вставка.",
+    "variants": [
+      {
+        "id": "v1_44",
+        "name": "Medusa Green/Thunder Brown",
+        "tone": "green",
+        "stock": {
+          "36": 0,
+          "37": 7,
+          "38": 0,
+          "39": 0,
+          "40": 6,
+          "41": 3,
+          "42": 8,
+          "43": 3,
+          "44": 5,
+          "45": 8,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-992-U992BB-WB-EDIT-2.jpg?v=1794338361&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-992-U992BB-WB-EDIT-7.jpg?v=1794338361&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-992-U992BB-WB-EDIT-3.jpg?v=1794338361&width=840"
+        ]
+      },
+      {
+        "id": "v1_150",
+        "name": "Light Arctic Grey/Blue Gemstone",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 3,
+          "38": 7,
+          "39": 4,
+          "40": 0,
+          "41": 3,
+          "42": 0,
+          "43": 3,
+          "44": 3,
+          "45": 3,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-992-U992AR-WB-EDIT-2.jpg?v=1794432024&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-992-U992AR-WB-EDIT-7.jpg?v=1794432024&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-992-U992AR-WB-EDIT-3.jpg?v=1794432024&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv086",
+    "model": "Made In USA 993",
+    "brand": "New Balance",
+    "category": "lifestyle",
+    "tag": "Sale",
+    "price": 137900,
+    "originalPrice": 162900,
+    "stars": [
+      2,
+      1,
+      6,
+      14,
+      122
+    ],
+    "description": "Плотная посадка у пятки и мягкий воротник. Панели из замши обрамляют крупные сетчатые секции модели 993.",
+    "variants": [
+      {
+        "id": "v5_29",
+        "name": "Black",
+        "tone": "black",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 0,
+          "39": 4,
+          "40": 0,
+          "41": 2,
+          "42": 8,
+          "43": 4,
+          "44": 6,
+          "45": 4,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/U993BL_new_balance_made_in_usa_993__black_4.jpg?v=1793081623&width=840",
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/U993BL_new_balance_made_in_usa_993__black_6.jpg?v=1793081624&width=840",
+          "https://cdn.shopify.com/s/files/1/0616/3517/files/U993BL_new_balance_made_in_usa_993__black_7.jpg?v=1793081624&width=840"
+        ]
+      },
+      {
+        "id": "v1_106",
+        "name": "Shadow Blue/Cortado",
+        "tone": "blue",
+        "stock": {
+          "36": 0,
+          "37": 7,
+          "38": 2,
+          "39": 8,
+          "40": 0,
+          "41": 8,
+          "42": 0,
+          "43": 7,
+          "44": 2,
+          "45": 5,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-993-U993BC-WB-EDIT-2.jpg?v=1794337659&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-993-U993BC-WB-EDIT-7.jpg?v=1794337660&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-NEWBALANCE-993-U993BC-WB-EDIT-3.jpg?v=1794337659&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv097",
+    "model": "Air Max 90 Premium",
+    "brand": "Nike",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 86900,
+    "originalPrice": 86900,
+    "stars": [
+      1,
+      0,
+      2,
+      8,
+      73
+    ],
+    "description": "Премиальная версия Air Max 90 с фактурными накладками и видимой воздушной камерой в контрастной рамке.",
+    "variants": [
+      {
+        "id": "v1_59",
+        "name": "Light Orewood Brown/Neutral Olive",
+        "tone": "brown",
+        "stock": {
+          "36": 4,
+          "37": 5,
+          "38": 2,
+          "39": 3,
+          "40": 0,
+          "41": 0,
+          "42": 3,
+          "43": 8,
+          "44": 2,
+          "45": 3,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IX8056-104_PHSLH000-2000.jpg?v=1792696339&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Nike-AirMaxPremiumGroup-IG-2.jpg?v=1792696389&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Nike-AirMaxPremiumGroup-IG-3.jpg?v=1792696389&width=840"
+        ]
+      },
+      {
+        "id": "v1_69",
+        "name": "Black/White",
+        "tone": "black",
+        "stock": {
+          "36": 0,
+          "37": 5,
+          "38": 1,
+          "39": 8,
+          "40": 4,
+          "41": 6,
+          "42": 7,
+          "43": 0,
+          "44": 8,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ7129-001_PHSLH000-2000.jpg?v=1793030866&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ7129-001_PHCFH001-2000.jpg?v=1793030866&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ7129-001_PHSRH001-2000.jpg?v=1793030866&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv100",
+    "model": "Air Max 95 OG",
+    "brand": "Nike",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 96900,
+    "originalPrice": 96900,
+    "stars": [
+      0,
+      1,
+      3,
+      8,
+      117
+    ],
+    "description": "Плавные полосы проходят от пятки к носку. Петли шнуровки скрыты между слоями, а блоки Air видны с двух сторон.",
+    "variants": [
+      {
+        "id": "v1_173",
+        "name": "Photon Dust/Sweet Beet",
+        "tone": "grey",
+        "stock": {
+          "36": 2,
+          "37": 3,
+          "38": 0,
+          "39": 0,
+          "40": 3,
+          "41": 0,
+          "42": 8,
+          "43": 1,
+          "44": 8,
+          "45": 2,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HM4740-016_PHSLH000-2000.jpg?v=1790707877&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HM4740-016_PHCFH001-2000.jpg?v=1790707877&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HM4740-016_PHSRH001-2000.jpg?v=1790707877&width=840"
+        ]
+      },
+      {
+        "id": "v40_16",
+        "name": "Sail/Total Orange",
+        "tone": "cream",
+        "stock": {
+          "36": 5,
+          "37": 0,
+          "38": 5,
+          "39": 8,
+          "40": 0,
+          "41": 1,
+          "42": 2,
+          "43": 7,
+          "44": 3,
+          "45": 2,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IR1944-102_PHSLH000-2000.jpg?v=1795112737&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Nike-7-11-IGPost-2.png?v=1795551290&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Nike-7-11-IGPost-3.png?v=1795551290&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv107",
+    "model": "Dunk Low Retro",
+    "brand": "Nike",
+    "category": "skate",
+    "tag": "Sale",
+    "price": 62900,
+    "originalPrice": 77900,
+    "stars": [
+      0,
+      1,
+      6,
+      18,
+      171
+    ],
+    "description": "Низкие Dunk с плоской резиновой подошвой, мягким бортиком и контрастной кожаной отделкой носка.",
+    "variants": [
+      {
+        "id": "v1_23",
+        "name": "Shadow Brown/Coconut Milk",
+        "tone": "brown",
+        "stock": {
+          "36": 5,
+          "37": 6,
+          "38": 0,
+          "39": 0,
+          "40": 1,
+          "41": 4,
+          "42": 2,
+          "43": 5,
+          "44": 8,
+          "45": 3,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IM4415-201_PHSLH000-2000.jpg?v=1793221611&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IM4415-201_PHCFH001-2000.jpg?v=1793221611&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IM4415-201_PHSRH001-2000.jpg?v=1793221611&width=840"
+        ]
+      },
+      {
+        "id": "v1_31",
+        "name": "Night Forest/Black",
+        "tone": "green",
+        "stock": {
+          "36": 1,
+          "37": 6,
+          "38": 0,
+          "39": 6,
+          "40": 5,
+          "41": 4,
+          "42": 0,
+          "43": 0,
+          "44": 6,
+          "45": 1,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ0154-300_PHSLH000-2000.jpg?v=1793218409&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ0154-300_PHCFH001-2000.jpg?v=1793218409&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ0154-300_PHSRH001-2000.jpg?v=1793218409&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv111",
+    "model": "Kobe 3 Low Protro",
+    "brand": "Nike",
+    "category": "basketball",
+    "tag": "Hot",
+    "price": 129900,
+    "originalPrice": 129900,
+    "stars": [
+      0,
+      3,
+      5,
+      15,
+      98
+    ],
+    "description": "Баскетбольный силуэт Kobe с внешней сетчатой структурой поверх верха. Низкий воротник оставляет свободу движения.",
+    "variants": [
+      {
+        "id": "v8_5",
+        "name": "Total Orange - Blue Void",
+        "tone": "orange",
+        "stock": {
+          "36": 4,
+          "37": 0,
+          "38": 1,
+          "39": 1,
+          "40": 0,
+          "41": 3,
+          "42": 1,
+          "43": 5,
+          "44": 7,
+          "45": 0,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/26NIKABASKO6JM2XGG39U_Total_Orange_Blue_Void.jpg?v=1796984121&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/JA7845800_TotalOrangeBlueVoid_AL_wbiiqyhh.jpg?v=1796984120&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/JA7845800_TotalOrangeBlueVoid_TOP_xi7xdfv0.jpg?v=1796984120&width=840"
+        ]
+      },
+      {
+        "id": "v8_165",
+        "name": "Safety Orange - Sundial - Picante Red",
+        "tone": "red",
+        "stock": {
+          "36": 4,
+          "37": 2,
+          "38": 7,
+          "39": 0,
+          "40": 3,
+          "41": 8,
+          "42": 2,
+          "43": 0,
+          "44": 0,
+          "45": 1,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IO6260-800_PHSRH000-2000_f2381e00-8069-4d42-921a-0bdfb71f01e4.jpg?v=1793308382&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IO6260-800_PHCFH001-2000_8d3876b5-5247-4b62-8a89-a5c7c6e753f5.jpg?v=1793308382&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/AURORA_IO6260-800_PHCBH000-2000_b99e29ff-0e59-4e82-8543-fb34526bd572.jpg?v=1793308383&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv113",
+    "model": "Pegasus Premium",
+    "brand": "Nike",
+    "category": "running",
+    "tag": "Sale",
+    "price": 124900,
+    "originalPrice": 139900,
+    "stars": [
+      1,
+      3,
+      3,
+      12,
+      115
+    ],
+    "description": "Полноразмерный воздушный блок между слоями пены задаёт высокий профиль. Верх плотно прилегает к подъёму.",
+    "variants": [
+      {
+        "id": "v1_105",
+        "name": "Sail/Black",
+        "tone": "cream",
+        "stock": {
+          "36": 2,
+          "37": 4,
+          "38": 0,
+          "39": 0,
+          "40": 4,
+          "41": 0,
+          "42": 7,
+          "43": 8,
+          "44": 8,
+          "45": 4,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ2592-111_PHSLH000-2000.jpg?v=1794597572&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ2592-111_PHCFH001-2000.jpg?v=1794597571&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ2592-111_PHSRH001-2000.jpg?v=1794597572&width=840"
+        ]
+      },
+      {
+        "id": "v40_99",
+        "name": "Light Khaki/Metallic Gold",
+        "tone": "brown",
+        "stock": {
+          "36": 5,
+          "37": 3,
+          "38": 8,
+          "39": 5,
+          "40": 5,
+          "41": 0,
+          "42": 8,
+          "43": 7,
+          "44": 0,
+          "45": 1,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ2593-200_PHSLH000-2000.jpg?v=1791312034&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ2593-200_PHCFH001-2000.jpg?v=1791312034&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ2593-200_PHSRH001-2000.jpg?v=1791312034&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv116",
+    "model": "Shox TL",
+    "brand": "Nike",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 94900,
+    "originalPrice": 94900,
+    "stars": [
+      2,
+      1,
+      5,
+      14,
+      80
+    ],
+    "description": "Ряд амортизирующих колонн проходит по всей длине подошвы. Боковой каркас образует графичный узор поверх сетки.",
+    "variants": [
+      {
+        "id": "v1_239",
+        "name": "Black/Tough Red",
+        "tone": "black",
+        "stock": {
+          "36": 0,
+          "37": 0,
+          "38": 6,
+          "39": 7,
+          "40": 8,
+          "41": 7,
+          "42": 2,
+          "43": 0,
+          "44": 4,
+          "45": 8,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IM5167-002_PHSLH000-2000.jpg?v=1795113571&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Nike-Women_sNikeShoxTL-IG-1.jpg?v=1795113699&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Nike-Women_sNikeShoxTL-IG-6.jpg?v=1795113699&width=840"
+        ]
+      },
+      {
+        "id": "v40_145",
+        "name": "Metallic Silver/Wolf Grey",
+        "tone": "grey",
+        "stock": {
+          "36": 8,
+          "37": 0,
+          "38": 5,
+          "39": 4,
+          "40": 4,
+          "41": 0,
+          "42": 0,
+          "43": 1,
+          "44": 6,
+          "45": 2,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IH4466-095_PHSLH000-2000_7b9b3c55-4d7d-4d9e-8fba-6c6ed61ce05b.jpg?v=1759703429&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IH4466-095_PHCFH001-2000_c52fb3d7-c313-4e9b-a600-791a975ad57e.jpg?v=1759703429&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IH4466-095_PHSRH001-2000_be1a3ddf-8a80-4c5f-aae4-08d99e32c605.jpg?v=1759703429&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv117",
+    "model": "Vomero Plus",
+    "brand": "Nike",
+    "category": "running",
+    "tag": "Hot",
+    "price": 104900,
+    "originalPrice": 104900,
+    "stars": [
+      0,
+      3,
+      2,
+      13,
+      106
+    ],
+    "description": "Объёмная межподошва с заметным изгибом у носка. Мягкая посадка для спокойных километров и длительных тренировок.",
+    "variants": [
+      {
+        "id": "v1_12",
+        "name": "Particle Rose/Sail",
+        "tone": "pink",
+        "stock": {
+          "36": 5,
+          "37": 4,
+          "38": 6,
+          "39": 0,
+          "40": 1,
+          "41": 5,
+          "42": 0,
+          "43": 6,
+          "44": 7,
+          "45": 0,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HV8154-609_PHSLH000-2000.jpg?v=1793138240&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HV8154-609_PHCFH001-2000.jpg?v=1793138240&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HV8154-609_PHSRH001-2000.jpg?v=1793138240&width=840"
+        ]
+      },
+      {
+        "id": "v1_30",
+        "name": "Sail/Black",
+        "tone": "cream",
+        "stock": {
+          "36": 4,
+          "37": 5,
+          "38": 2,
+          "39": 4,
+          "40": 0,
+          "41": 2,
+          "42": 5,
+          "43": 0,
+          "44": 0,
+          "45": 2,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HV8150-117_PHSLH000-2000.jpg?v=1793217371&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HV8150-117_PHCFH001-2000.jpg?v=1793217371&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HV8150-117_PHSRH001-2000.jpg?v=1793217371&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv119",
+    "model": "Zoom Streak 3",
+    "brand": "Nike",
+    "category": "running",
+    "tag": "Sale",
+    "price": 82900,
+    "originalPrice": 97900,
+    "stars": [
+      1,
+      0,
+      4,
+      8,
+      62
+    ],
+    "description": "Лёгкая беговая пара с узким профилем и тонким язычком. Контрастный логотип вытянут вдоль боковой части.",
+    "variants": [
+      {
+        "id": "v1_245",
+        "name": "Total Orange/Black",
+        "tone": "orange",
+        "stock": {
+          "36": 8,
+          "37": 5,
+          "38": 7,
+          "39": 0,
+          "40": 0,
+          "41": 2,
+          "42": 6,
+          "43": 7,
+          "44": 5,
+          "45": 0,
+          "46": 4
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ8012-800_PHSLH000-2000.jpg?v=1790710013&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ8012-800_PHCFH001-2000.jpg?v=1790710013&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ8012-800_PHSRH001-2000.jpg?v=1790710013&width=840"
+        ]
+      },
+      {
+        "id": "v40_108",
+        "name": "Black/Volt",
+        "tone": "black",
+        "stock": {
+          "36": 8,
+          "37": 3,
+          "38": 2,
+          "39": 8,
+          "40": 0,
+          "41": 4,
+          "42": 6,
+          "43": 4,
+          "44": 4,
+          "45": 0,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ8012-001_PHSLH000-2000.jpg?v=1782765212&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ8012-001_PHCFH001-2000.jpg?v=1782765212&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_IQ8012-001_PHSRH001-2000.jpg?v=1782765212&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv120",
+    "model": "Zoom Vomero 5",
+    "brand": "Nike",
+    "category": "lifestyle",
+    "tag": "Hot",
+    "price": 85900,
+    "originalPrice": 85900,
+    "stars": [
+      2,
+      3,
+      5,
+      13,
+      73
+    ],
+    "description": "Слои сетки и синтетики с открытой решёткой на пятке. Небольшие отражающие детали подчёркивают конструкцию верха.",
+    "variants": [
+      {
+        "id": "v1_8",
+        "name": "Light Orewood Brown/Mink Brown",
+        "tone": "brown",
+        "stock": {
+          "36": 6,
+          "37": 2,
+          "38": 0,
+          "39": 0,
+          "40": 3,
+          "41": 7,
+          "42": 6,
+          "43": 2,
+          "44": 0,
+          "45": 8,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_FJ4151-103_PHSLH000-2000.jpg?v=1793220384&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_FJ4151-103_PHCFH001-2000.jpg?v=1793220384&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_FJ4151-103_PHSRH001-2000.jpg?v=1793220384&width=840"
+        ]
+      },
+      {
+        "id": "v1_22",
+        "name": "Vast Grey/Photon Dust",
+        "tone": "grey",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 6,
+          "39": 8,
+          "40": 8,
+          "41": 2,
+          "42": 0,
+          "43": 3,
+          "44": 0,
+          "45": 6,
+          "46": 5
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ0458-004_PHSLH000-2000.jpg?v=1790711076&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ0458-004_PHCFH001-2000.jpg?v=1790711076&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/AURORA_HQ0458-004_PHSRH001-2000.jpg?v=1790711076&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv128",
+    "model": "ProGrid Triumph 4",
+    "brand": "Saucony",
+    "category": "running",
+    "tag": "Sale",
+    "price": 77900,
+    "originalPrice": 87900,
+    "stars": [
+      0,
+      0,
+      3,
+      18,
+      115
+    ],
+    "description": "Архивная модель с открытой сеткой и блестящими накладками вокруг шнуровки. Толстый воротник смягчает посадку.",
+    "variants": [
+      {
+        "id": "v8_211",
+        "name": "Black - Carbon",
+        "tone": "black",
+        "stock": {
+          "36": 6,
+          "37": 2,
+          "38": 3,
+          "39": 0,
+          "40": 1,
+          "41": 0,
+          "42": 1,
+          "43": 0,
+          "44": 2,
+          "45": 6,
+          "46": 3
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_8.jpg?v=1793651983&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_9.jpg?v=1793651983&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_11.jpg?v=1793651983&width=840"
+        ]
+      },
+      {
+        "id": "v40_198",
+        "name": "Seafoam/Seafoam",
+        "tone": "green",
+        "stock": {
+          "36": 0,
+          "37": 6,
+          "38": 3,
+          "39": 8,
+          "40": 0,
+          "41": 6,
+          "42": 6,
+          "43": 0,
+          "44": 3,
+          "45": 4,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-SAUCONY-TRIUMPH4-S101193-1010-WB-1.jpg?v=1788382536&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-SAUCONY-TRIUMPH4-S101193-1010-WB-6.jpg?v=1788382536&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-SAUCONY-TRIUMPH4-S101193-1010-WB-2.jpg?v=1788382537&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv129",
+    "model": "Shadow 6000 GTX",
+    "brand": "Saucony",
+    "category": "lifestyle",
+    "tag": "New",
+    "price": 91900,
+    "originalPrice": 91900,
+    "stars": [
+      1,
+      3,
+      5,
+      22,
+      74
+    ],
+    "description": "Защищённая версия Shadow с мембраной GTX. Сочетание плотного верха и рельефной подошвы для переменчивой погоды.",
+    "variants": [
+      {
+        "id": "v8_212",
+        "name": "Fatigue",
+        "tone": "green",
+        "stock": {
+          "36": 8,
+          "37": 1,
+          "38": 0,
+          "39": 5,
+          "40": 1,
+          "41": 8,
+          "42": 0,
+          "43": 3,
+          "44": 1,
+          "45": 0,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_a369fbb6-abf7-4d81-8d14-23162d6b0c4c.jpg?v=1793651989&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_1_65f3bbf5-cf1e-4c08-bc11-bf1901e43189.jpg?v=1793651989&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_3_3397060d-42fa-4fdf-afca-9505a70dee05.jpg?v=1793651989&width=840"
+        ]
+      },
+      {
+        "id": "v8_222",
+        "name": "Naval",
+        "tone": "blue",
+        "stock": {
+          "36": 1,
+          "37": 6,
+          "38": 7,
+          "39": 7,
+          "40": 0,
+          "41": 5,
+          "42": 0,
+          "43": 0,
+          "44": 3,
+          "45": 1,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_ffa535b9-602a-40c0-808d-fa525e8772b8.jpg?v=1793652022&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_1_35732b2e-aa01-4f8e-9ea8-4ba5e56e8fbc.jpg?v=1793652021&width=840",
+          "https://cdn.shopify.com/s/files/1/0094/2252/files/jpg_3_67074340-5791-40b6-a692-e2af5581211c.jpg?v=1793652022&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv132",
+    "model": "Curry 12",
+    "brand": "Under Armour",
+    "category": "basketball",
+    "tag": "Hot",
+    "price": 109900,
+    "originalPrice": 109900,
+    "stars": [
+      1,
+      3,
+      4,
+      22,
+      95
+    ],
+    "description": "Игровая модель Curry с гладким переходом от подошвы к боковине. Плотная шнуровка фиксирует середину стопы.",
+    "variants": [
+      {
+        "id": "v29_34",
+        "name": "Pisces",
+        "tone": "blue",
+        "stock": {
+          "36": 3,
+          "37": 0,
+          "38": 2,
+          "39": 5,
+          "40": 5,
+          "41": 0,
+          "42": 7,
+          "43": 1,
+          "44": 3,
+          "45": 0,
+          "46": 2
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028496-494-under-urmour-curry-12-pisces-stephen-curry-scarpa-da-basket-nba.jpg?v=1741879695&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028496-494-under-urmour-curry-12-pisces-scarpa-da-basket-stephen-curry-nba-1.jpg?v=1741881178&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028496-494-under-urmour-curry-12-pisces-scarpa-da-basket-stephen-curry-nba-0.jpg?v=1741881179&width=840"
+        ]
+      },
+      {
+        "id": "v29_35",
+        "name": "Spark",
+        "tone": "yellow",
+        "stock": {
+          "36": 1,
+          "37": 0,
+          "38": 4,
+          "39": 0,
+          "40": 4,
+          "41": 6,
+          "42": 3,
+          "43": 5,
+          "44": 2,
+          "45": 5,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028497-600-under-armour-curry-12-spark-scarpe-basket-basketball-store2.jpg?v=1740746686&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028497-600-under-armour-curry-12-spark-scarpe-basket-basketball-store4.jpg?v=1740746686&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028497-600-under-armour-curry-12-spark-scarpe-basket-basketball-store1.jpg?v=1740746686&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv134",
+    "model": "Curry 2",
+    "brand": "Under Armour",
+    "category": "basketball",
+    "tag": "Sale",
+    "price": 84900,
+    "originalPrice": 104900,
+    "stars": [
+      1,
+      0,
+      3,
+      18,
+      114
+    ],
+    "description": "Высокий воротник, выраженный задник и контрастная отделка. Вторая именная модель Curry в ретрорасцветках.",
+    "variants": [
+      {
+        "id": "v29_82",
+        "name": "Suit & Tie",
+        "tone": "black",
+        "stock": {
+          "36": 5,
+          "37": 5,
+          "38": 7,
+          "39": 1,
+          "40": 4,
+          "41": 0,
+          "42": 1,
+          "43": 3,
+          "44": 0,
+          "45": 2,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027361-101-under-armour-curry-2-white-scarpa-da-basket-nba-stephen-curry-0-1000x1000.jpg?v=1709824222&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027361-101-under-armour-curry-2-white-scarpa-da-basket-nba-stephen-curry-5-1000x1000h.jpg?v=1709824754&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3027361-101-under-armour-curry-2-white-scarpa-da-basket-nba-stephen-curry-4-1000x1000h.jpg?v=1709824754&width=840"
+        ]
+      },
+      {
+        "id": "v29_83",
+        "name": "Domaine Curry",
+        "tone": "brown",
+        "stock": {
+          "36": 3,
+          "37": 5,
+          "38": 0,
+          "39": 3,
+          "40": 6,
+          "41": 0,
+          "42": 1,
+          "43": 0,
+          "44": 7,
+          "45": 2,
+          "46": 6
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/under-urmour-curry-2-domaine-curry-3026052-6015-1000x1000.jpg?v=1709826890&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/under-urmour-curry-2-domaine-curry-3026052-6010-1000x1000.jpg?v=1709826890&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/under-urmour-curry-2-domaine-curry-3026052-6013-1000x1000.jpg?v=1709826890&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv137",
+    "model": "Curry Fox 1",
+    "brand": "Under Armour",
+    "category": "basketball",
+    "tag": "Hot",
+    "price": 92900,
+    "originalPrice": 92900,
+    "stars": [
+      2,
+      0,
+      3,
+      17,
+      140
+    ],
+    "description": "Силуэт De’Aaron Fox с широкой передней частью и заметным боковым ремнём. Рассчитан на быстрый первый шаг.",
+    "variants": [
+      {
+        "id": "v29_32",
+        "name": "Gamer",
+        "tone": "green",
+        "stock": {
+          "36": 8,
+          "37": 0,
+          "38": 6,
+          "39": 0,
+          "40": 4,
+          "41": 8,
+          "42": 7,
+          "43": 2,
+          "44": 8,
+          "45": 0,
+          "46": 7
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/6001920-001-under-urmour-curry-fox-1-gamer-scarpe-da-basket-de-aaron-fox-scarpa-da-basket-nba-5.jpg?v=1743241662&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/6001920-001-under-urmour-curry-fox-1-gamer-scarpe-da-basket-de-aaron-fox-scarpa-da-basket-nba-3.jpg?v=1743241665&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/6001920-001-under-urmour-curry-fox-1-gamer-scarpe-da-basket-de-aaron-fox-scarpa-da-basket-nba-3_e3f944b3-56cc-47f7-8c88-3e4b4e95516c.jpg?v=1743501170&width=840"
+        ]
+      },
+      {
+        "id": "v29_37",
+        "name": "Light the Beam",
+        "tone": "purple",
+        "stock": {
+          "36": 3,
+          "37": 2,
+          "38": 1,
+          "39": 0,
+          "40": 7,
+          "41": 6,
+          "42": 0,
+          "43": 8,
+          "44": 4,
+          "45": 0,
+          "46": 1
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028803-535_-under-armour-curry-fox-1-light-the-beam-scarpa-da-basket-de-aaron-fox-nba-3-1000x1000.jpg?v=1740497837&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028803-535_-under-armour-curry-fox-1-light-the-beam-scarpa-da-basket-de-aaron-fox-nba-5-1000x1000.jpg?v=1740497837&width=840",
+          "https://cdn.shopify.com/s/files/1/0692/7027/4315/files/3028803-535_-under-armour-curry-fox-1-light-the-beam-scarpa-da-basket-de-aaron-fox-nba-1-1000x1000.jpg?v=1740497838&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv142",
+    "model": "OTW Era 95 Vibram",
+    "brand": "Vans",
+    "category": "skate",
+    "tag": "Sale",
+    "price": 83900,
+    "originalPrice": 103900,
+    "stars": [
+      1,
+      3,
+      3,
+      18,
+      104
+    ],
+    "description": "Классический верх Era с цветочным рисунком и рельефной подошвой Vibram. Мягкий бортик обрамляет щиколотку.",
+    "variants": [
+      {
+        "id": "v1_46",
+        "name": "Floral River Taupe/White",
+        "tone": "brown",
+        "stock": {
+          "36": 0,
+          "37": 3,
+          "38": 0,
+          "39": 6,
+          "40": 5,
+          "41": 2,
+          "42": 8,
+          "43": 7,
+          "44": 2,
+          "45": 2,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-ERA95-VN00114BIGC-WB-2.jpg?v=1791402750&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Vans-OTWVibram-IGPost-6.png?v=1791843161&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Vans-OTWVibram-IGPost-5.png?v=1791843159&width=840"
+        ]
+      },
+      {
+        "id": "v1_195",
+        "name": "Floral Black/White",
+        "tone": "black",
+        "stock": {
+          "36": 2,
+          "37": 0,
+          "38": 0,
+          "39": 0,
+          "40": 5,
+          "41": 5,
+          "42": 1,
+          "43": 1,
+          "44": 1,
+          "45": 8,
+          "46": 8
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-ERA95-VN00114BBLK-WB-2.jpg?v=1791402745&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Vans-OTWVibram-IGPost-8.png?v=1791843225&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-Vans-OTWVibram-IGPost-9.png?v=1791843223&width=840"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sv143",
+    "model": "OTW Half Cab 33 Decon Vibram",
+    "brand": "Vans",
+    "category": "skate",
+    "tag": "New",
+    "price": 92900,
+    "originalPrice": 92900,
+    "stars": [
+      2,
+      3,
+      6,
+      9,
+      72
+    ],
+    "description": "Облегчённая конструкция Half Cab с высоким язычком, цветочным мотивом и фактурным протектором Vibram.",
+    "variants": [
+      {
+        "id": "v40_154",
+        "name": "Floral/Multi",
+        "tone": "red",
+        "stock": {
+          "36": 1,
+          "37": 0,
+          "38": 8,
+          "39": 2,
+          "40": 0,
+          "41": 5,
+          "42": 8,
+          "43": 4,
+          "44": 3,
+          "45": 8,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-HALFCAB-VN00110E448-WB-2.jpg?v=1789577871&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-HALFCAB-VN00110E448-WB-7.jpg?v=1789577871&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-HALFCAB-VN00110E448-WB-3.jpg?v=1789577871&width=840"
+        ]
+      },
+      {
+        "id": "v40_220",
+        "name": "Floral/Black",
+        "tone": "black",
+        "stock": {
+          "36": 1,
+          "37": 0,
+          "38": 4,
+          "39": 6,
+          "40": 0,
+          "41": 1,
+          "42": 3,
+          "43": 4,
+          "44": 2,
+          "45": 4,
+          "46": 0
+        },
+        "photos": [
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-HALFCAB-VN00110EBLK-WB-2.jpg?v=1789577844&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-HALFCAB-VN00110EBLK-WB-7.jpg?v=1789577844&width=840",
+          "https://cdn.shopify.com/s/files/1/0214/7974/files/Sneaker-Politics-VANS-HALFCAB-VN00110EBLK-WB-3.jpg?v=1789577844&width=840"
+        ]
+      }
+    ]
+  }
+]
