@@ -5,6 +5,7 @@ import '../../../core/data/vault.dart';
 import '../../auth/domain/account.dart';
 import '../../cart/domain/bag.dart';
 import '../../catalog/domain/catalog.dart';
+import '../../catalog/data/product.dart';
 import '../../checkout/domain/order.dart';
 import '../../product/domain/sneaker.dart';
 import '../../profile/domain/profile.dart';
@@ -112,6 +113,9 @@ class ShopCubit extends Cubit<ShopState> {
     }
     if (list.isEmpty) throw StateError('Empty catalog');
     final data = await store.load(account.id);
+    for(final row in rows(data,'cloud')){
+      list.add(Product.fromJson(row).toSneaker());
+    }
     final fresh = data['release'] == null;
     data['release'] ??= DateTime.now()
         .add(const Duration(minutes: 5))
@@ -125,6 +129,19 @@ class ShopCubit extends Cubit<ShopState> {
     tick();
   }
 
+  // Retain old SKUs so a saved bag still resolves after a feed change.
+  Future<bool> mergeCloud(List<Product> feed) {
+    final merged=<int,Product>{for(final p in feed) p.id:p};
+    for(final row in rows(state.data,'cloud')){
+      final p=Product.fromJson(row);
+      merged.putIfAbsent(p.id,()=>p);
+    }
+    final items=List<Sneaker>.unmodifiable([
+      ...state.products.where((p)=>!p.id.startsWith('dj')),
+      ...merged.values.map((p)=>p.toSneaker()),
+    ]);
+    return patch({'cloud':merged.values.map((p)=>p.toJson()).toList()},products:items);
+  }
   void tick() {
     if (state == vacant) return;
     final now = DateTime.now();
@@ -153,10 +170,10 @@ class ShopCubit extends Cubit<ShopState> {
     return super.close();
   }
 
-  Future<bool> patch(Data changes) {
+  Future<bool> patch(Data changes,{List<Sneaker>? products}) {
     final old = state;
     if (old == vacant) return Future.value(false);
-    final updated = ShopState(old.user, old.products, {
+    final updated = ShopState(old.user, products ?? old.products, {
       ...old.data,
       ...changes,
     });
