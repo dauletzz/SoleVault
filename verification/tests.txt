@@ -1,0 +1,28 @@
+00:00 +0: loading test/foundation_test.dart
+00:00 +0: test/foundation_test.dart: SKU, brands, categories, tags and media
+00:00 +1: test/foundation_test.dart: Catalog pages have no gaps or overlap
+00:00 +2: test/foundation_test.dart: Color and size filters apply to the same SKU
+00:00 +3: test/foundation_test.dart: Price sorting and sale filtering
+00:00 +4: test/foundation_test.dart: Broken response can be retried
+00:00 +5: test/foundation_test.dart: Empty catalog state
+00:00 +6: test/foundation_test.dart: Changing color and product resets the frame
+00:00 +7: test/foundation_test.dart: Stock, pricing, promo and shipping rules
+00:00 +8: test/foundation_test.dart: Material 3, local fonts and theme contrast
+00:00 +9: loading test/network_test.dart
+00:04 +9: test/network_test.dart: Price accepts integer or decimal and rejects NaN
+00:04 +10: test/network_test.dart: Reject empty, malformed and duplicate results
+00:04 +11: test/network_test.dart: Restored offline bag resolves a cloud SKU and stays private
+00:05 +12: test/network_test.dart: Only valid product links survive authentication once
+00:05 +13: test/network_test.dart: HTTP failure, retry, spinner and feed
+00:06 +14: test/network_test.dart: Search publishes only the last value after 350 ms
+00:06 +15: loading test/flow_test.dart
+00:07 +15: test/flow_test.dart: Protected URLs require a session
+00:08 +16: test/flow_test.dart: Local signup, logout, challenge and password rotation
+00:09 +17: test/flow_test.dart: Luhn, networks, expiry
+00:09 +18: test/flow_test.dart: Isolated bags, persisted order and verified reviews
+00:10 +19: test/flow_test.dart: App journey Size(320.0, 568.0)
+00:14 +20: test/flow_test.dart: App journey Size(390.0, 860.0)
+00:16 +21: test/flow_test.dart: App journey Size(800.0, 1280.0)
+00:18 +22: loading test/payment_test.dart
+00:19 +22: test/payment_test.dart: Card: 3DS, decline, retry, single commit and no saved PAN
+00:21 +23: All tests passed!
