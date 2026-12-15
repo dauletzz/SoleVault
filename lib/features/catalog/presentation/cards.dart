@@ -1,3 +1,4 @@
+import 'dart:async';
 import '../../../core/presentation/ui.dart';
 
 void details(BuildContext c, Sneaker p, {String? tag, String? variant}) {
@@ -168,13 +169,26 @@ class Shelf extends StatelessWidget {
   }
 }
 
-class SearchBox extends StatelessWidget {
+class SearchBox extends StatefulWidget {
   final ValueChanged<String> changed;
   final String initial;
   const SearchBox(this.changed, {this.initial = '', super.key});
   @override
+  State<SearchBox> createState()=>_SearchBoxState();
+}
+class _SearchBoxState extends State<SearchBox>{
+  Timer? pending;
+  void changed(String value){pending?.cancel();widget.changed(value);}
+  void schedule(String value){
+    pending?.cancel();
+    if(value.isEmpty){changed(value);return;}
+    pending=Timer(const Duration(milliseconds:350),()=>changed(value));
+  }
+  @override
+  void dispose(){pending?.cancel();super.dispose();}
+  @override
   Widget build(BuildContext c) => Autocomplete<Sneaker>(
-    initialValue: TextEditingValue(text: initial),
+    initialValue: TextEditingValue(text: widget.initial),
     displayStringForOption: (p) => p.title,
     optionsBuilder: (v) => v.text.trim().isEmpty
         ? const <Sneaker>[]
@@ -192,7 +206,7 @@ class SearchBox extends StatelessWidget {
     fieldViewBuilder: (context, controller, node, submit) => TextField(
       controller: controller,
       focusNode: node,
-      onChanged: changed,
+      onChanged: schedule,
       onSubmitted: (_) => node.unfocus(),
       decoration: InputDecoration(
         hintText: c.tr(
