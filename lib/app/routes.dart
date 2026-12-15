@@ -9,7 +9,25 @@ import '../features/product/presentation/detail.dart';
 import '../features/profile/presentation/profile.dart';
 import '../features/discovery/presentation/club.dart';
 
+class ProductRedirect {
+  String? _pending;
+  String? resolve(Gate gate, Uri uri){
+    final path=uri.path;
+    if(path.startsWith('/product/')){
+      final validOrigin=uri.hasScheme ? uri.scheme=='narxoz' && uri.host=='store' : !uri.hasAuthority;
+      final match=RegExp(r'^/product/((?:sv|dj)[0-9]{1,12})$').firstMatch(path);
+      _pending=validOrigin && match!=null ? '/shoe/${match[1]}' : '/';
+    }
+    if(gate==Gate.member && _pending!=null){
+      final target=_pending;
+      _pending=null;
+      return target==path?null:target;
+    }
+    return guard(gate,path);
+  }
+}
 GoRouter routes(GateCubit auth) {
+  final links=ProductRedirect();
   GoRoute route(
     String path,
     Widget Function(BuildContext, GoRouterState) builder, {
@@ -47,9 +65,10 @@ GoRouter routes(GateCubit auth) {
   return GoRouter(
     initialLocation: '/splash',
     refreshListenable: auth.refresh,
-    redirect: (_, s) => guard(auth.state, s.uri.path),
+    redirect: (_, s) => links.resolve(auth.state,s.uri),
     onException: (c, s, r) => r.go('/'),
     routes: [
+      GoRoute(path:'/product/:id', redirect:(_,s)=>'/'),
       route('/splash', (_, s) => const Launch(), private: false),
       route('/intro', (_, s) => const Intro(), private: false),
       for (final name in ['login', 'register', 'reset'])

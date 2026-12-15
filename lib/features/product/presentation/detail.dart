@@ -332,7 +332,7 @@ class _DetailState extends State<Detail> {
           Ratings(p),
         ],
       ),
-      actions: [BagIcon(target: target)],
+      actions: [if(!c.canPop()) IconButton(onPressed:()=>c.go("/"),icon:const Icon(Icons.home_outlined)),BagIcon(target: target)],
       bottom: Container(
         key: source,
         child: ActionButton(
