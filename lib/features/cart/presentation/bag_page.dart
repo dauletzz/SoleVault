@@ -72,9 +72,7 @@ class BagPage extends StatelessWidget {
       bottom: s.lines.isEmpty
           ? null
           : ActionButton(
-              t('Оформить', 'Рәсімдеу', 'Checkout') +
-                  ' · ' +
-                  c.money(s.net + Delivery.courier.cost(s.net)),
+              '${t('Оформить', 'Рәсімдеу', 'Checkout')} · ${c.money(s.net + Delivery.courier.cost(s.net))}',
               () => c.push('/checkout'),
             ),
     );
@@ -96,8 +94,9 @@ class BagTile extends StatelessWidget {
           if (store.state.user.id == uid &&
               store.add(l) &&
               store.state.promo.isEmpty &&
-              code.isNotEmpty)
+              code.isNotEmpty) {
             store.coupon(code);
+          }
         },
       );
     }
@@ -151,7 +150,7 @@ class BagTile extends StatelessWidget {
                               ),
                           ],
                           onChanged: (n) {
-                            if (!c.shop.edit(l, size: n))
+                            if (!c.shop.edit(l, size: n)) {
                               c.say(
                                 t(
                                   'Недостаточно товара',
@@ -159,6 +158,7 @@ class BagTile extends StatelessWidget {
                                   'Not enough stock',
                                 ),
                               );
+                            }
                           },
                         ),
                         Text(c.money(l.amount), style: c.type.labelLarge),
@@ -222,8 +222,9 @@ class _CouponState extends State<Coupon> {
   Widget build(BuildContext c) {
     final s = c.watch<ShopCubit>().state, t = c.tr;
     void apply() {
-      if (!c.shop.coupon(text.text))
+      if (!c.shop.coupon(text.text)) {
         c.say(t('Проверьте код', 'Кодты тексеріңіз', 'Invalid code'));
+      }
     }
 
     return AnimatedSwitcher(

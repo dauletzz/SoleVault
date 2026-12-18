@@ -18,7 +18,8 @@ class Review {
     this.helpful = 0,
     Iterable<Uri> photos = const [],
   }) : photos = List.unmodifiable(photos) {
-    if (stars < 1 || stars > 5 || helpful < 0 || text.trim().isEmpty)
+    if (stars < 1 || stars > 5 || helpful < 0 || text.trim().isEmpty) {
       throw ArgumentError('Неверные данные отзыва');
+    }
   }
 }

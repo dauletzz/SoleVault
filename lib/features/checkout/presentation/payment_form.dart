@@ -9,8 +9,9 @@ class Groups extends TextInputFormatter {
   String format(String raw) {
     var d = raw.replaceAll(RegExp(r'\D'), '');
     d = d.substring(0, math.min(d.length, date ? 4 : 16));
-    if (date)
+    if (date) {
       return d.length > 2 ? '${d.substring(0, 2)}/${d.substring(2)}' : d;
+    }
     return [
       for (int i = 0; i < d.length; i += 4)
         d.substring(i, math.min(i + 4, d.length)),

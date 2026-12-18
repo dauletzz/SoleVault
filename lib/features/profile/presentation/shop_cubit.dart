@@ -185,10 +185,11 @@ class ShopCubit extends Cubit<ShopState> {
       (_) => store.save(updated.user.id, updated.data),
     );
     _pending = result.catchError((Object e) {
-      if (!isClosed && identical(updated, state))
+      if (!isClosed && identical(updated, state)) {
         emit(
           ShopState(updated.user, updated.products, updated.data, failed: true),
         );
+      }
     });
     return result.then((_) => true, onError: (_) => false);
   }
@@ -244,8 +245,9 @@ class ShopCubit extends Cubit<ShopState> {
 
   bool coupon(String value) {
     final code = value.trim().toUpperCase();
-    if (Promo.parse(code) == null && !(code == 'DAILY' && state.prize > 0))
+    if (Promo.parse(code) == null && !(code == 'DAILY' && state.prize > 0)) {
       return false;
+    }
     patch({'promo': code});
     return true;
   }
@@ -317,8 +319,9 @@ class ShopCubit extends Cubit<ShopState> {
         state.reviewed(product.id) ||
         body.trim().length < 5 ||
         stars < 1 ||
-        stars > 5)
+        stars > 5) {
       return false;
+    }
     remember('reviews', {
       'id': nonce(),
       'product': product.id,

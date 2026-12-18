@@ -13,8 +13,9 @@ class CloudCatalog {
     final response = await client
         .get(endpoint, headers: {'Accept': 'application/json'})
         .timeout(const Duration(seconds: 10));
-    if (response.statusCode != 200)
+    if (response.statusCode != 200) {
       throw http.ClientException('HTTP ${response.statusCode}', endpoint);
+    }
     final body =
         jsonDecode(utf8.decode(response.bodyBytes)) as Map<String, dynamic>;
     final products = (body['products'] as List)

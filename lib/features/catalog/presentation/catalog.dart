@@ -177,8 +177,9 @@ class _HomeState extends State<Home> {
                                                 onPlay: (a) {
                                                   if (!MediaQuery.disableAnimationsOf(
                                                     c,
-                                                  ))
+                                                  )) {
                                                     a.repeat(reverse: true);
+                                                  }
                                                 },
                                               )
                                               .moveY(
@@ -245,8 +246,7 @@ class _HomeState extends State<Home> {
                     ),
                   ],
                   BlockTitle(
-                    t('Все модели', 'Барлық модельдер', 'All pairs') +
-                        ' · ${list.length}',
+                    '${t('Все модели', 'Барлық модельдер', 'All pairs')} · ${list.length}',
                   ),
                 ],
               ),
@@ -401,12 +401,12 @@ class _CatalogState extends State<Catalog> {
                                 useSafeArea: true,
                                 builder: (_) => Filters(q),
                               );
-                          if (result != null && mounted)
+                          if (result != null && mounted) {
                             setState(() => q = result);
+                          }
                         },
                         label: Text(
-                          t('Фильтры', 'Сүзгілер', 'Filters') +
-                              ' · ${list.length}',
+                          '${t('Фильтры', 'Сүзгілер', 'Filters')} · ${list.length}',
                         ),
                       ),
                       PopupMenuButton<SortOrder>(

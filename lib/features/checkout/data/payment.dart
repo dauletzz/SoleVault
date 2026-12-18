@@ -6,16 +6,18 @@ Network? networkOf(String value) {
   if (n.startsWith('4')) return Network.visa;
   if (n.length >= 4) {
     final b = int.tryParse(n.substring(0, 4)) ?? 0;
-    if (b >= 5100 && b <= 5599 || b >= 2221 && b <= 2720)
+    if (b >= 5100 && b <= 5599 || b >= 2221 && b <= 2720) {
       return Network.mastercard;
+    }
   }
   return null;
 }
 
 bool validCard(String value) {
   final digits = value.replaceAll(' ', '');
-  if (!RegExp(r'^\d{16}$').hasMatch(digits) || networkOf(digits) == null)
+  if (!RegExp(r'^\d{16}$').hasMatch(digits) || networkOf(digits) == null) {
     return false;
+  }
   var sum = 0;
   for (var i = 0; i < 16; i++) {
     var n = int.parse(digits[i]);

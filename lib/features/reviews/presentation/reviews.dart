@@ -270,8 +270,9 @@ class _WriteReviewState extends State<WriteReview> {
             text.trim().length < 5
                 ? null
                 : () {
-                    if (c.shop.review(widget.shoe, stars, text, photo))
+                    if (c.shop.review(widget.shoe, stars, text, photo)) {
                       Navigator.pop(c);
+                    }
                   },
           ),
         ],

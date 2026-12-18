@@ -68,8 +68,9 @@ class ProfilePage extends StatelessWidget {
                     GestureDetector(
                       onTap: () async {
                         final img = await pick(c);
-                        if (c.mounted && img != null)
+                        if (c.mounted && img != null) {
                           c.shop.patch({'avatar': img});
+                        }
                       },
                       child: Stack(
                         children: [
@@ -140,8 +141,9 @@ class ProfilePage extends StatelessWidget {
                             ],
                           ),
                         );
-                        if (c.mounted && value != null)
+                        if (c.mounted && value != null) {
                           c.shop.patch({'name': value});
+                        }
                       },
                       icon: const Icon(Icons.edit_outlined),
                     ),
@@ -161,8 +163,7 @@ class ProfilePage extends StatelessWidget {
                 Text(
                   s.spend >= 500000
                       ? 'ELITE'
-                      : t('До уровня', 'Келесі деңгей', 'Next tier') +
-                            ' ${s.spend < 150000 ? "PLUS" : "ELITE"} · ${c.money((s.spend < 150000 ? 150000 : 500000) - s.spend)}',
+                      : '${t('До уровня', 'Келесі деңгей', 'Next tier')} ${s.spend < 150000 ? "PLUS" : "ELITE"} · ${c.money((s.spend < 150000 ? 150000 : 500000) - s.spend)}',
                 ),
                 const Divider(height: 28),
                 Wrap(
@@ -207,8 +208,9 @@ class ProfilePage extends StatelessWidget {
                 try {
                   await c.read<GateCubit>().logout();
                 } catch (_) {
-                  if (c.mounted)
+                  if (c.mounted) {
                     c.say(t('Ошибка выхода', 'Қате', 'Sign-out failed'));
+                  }
                 }
               }
             },
@@ -233,10 +235,11 @@ class _Section extends State<ProfileSection> {
   @override
   void initState() {
     super.initState();
-    if (widget.name == 'notifications')
+    if (widget.name == 'notifications') {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) context.shop.patch({'read': context.s.notices.length});
       });
+    }
   }
 
   Future<void> card(BuildContext c) async {
@@ -307,7 +310,7 @@ class _Section extends State<ProfileSection> {
       ),
     );
     Widget content() {
-      if (key == 'settings')
+      if (key == 'settings') {
         return list([
           Glass(
             padding: EdgeInsets.zero,
@@ -370,7 +373,8 @@ class _Section extends State<ProfileSection> {
             ),
           ),
         ]);
-      if (key == 'help')
+      }
+      if (key == 'help') {
         return list([
           for (final pair in [
             (
@@ -427,6 +431,7 @@ class _Section extends State<ProfileSection> {
               children: [ListTile(title: Text(pair.$2))],
             ),
         ]);
+      }
       if (key == 'addresses' || key == 'cards') {
         final address = key == 'addresses';
         return list([
@@ -451,13 +456,14 @@ class _Section extends State<ProfileSection> {
                             c,
                             t('Удалить?', 'Өшіру керек пе?', 'Remove?'),
                           ) &&
-                          c.mounted)
+                          c.mounted) {
                         c.shop.patch({
                           key: rows(
                             c.s.data,
                             key,
                           ).where((v) => v['id'] != e['id']).toList(),
                         });
+                      }
                     },
                     icon: const Icon(Icons.delete_outline),
                   ),
@@ -478,13 +484,14 @@ class _Section extends State<ProfileSection> {
           }, icon: Icons.add),
         ]);
       }
-      if (rows(s.data, key).isEmpty)
+      if (rows(s.data, key).isEmpty) {
         return Empty(
           t('Здесь пока пусто', 'Әзірге бос', 'Nothing here yet'),
           tap: () => c.go('/catalog'),
           icon: Icons.inbox_outlined,
         );
-      if (key == 'reviews')
+      }
+      if (key == 'reviews') {
         return list([
           for (final e in s.reviews) ...[
             Text(s.shoe(e['product']).title, style: c.type.titleMedium),
@@ -492,7 +499,8 @@ class _Section extends State<ProfileSection> {
             ReviewCard(e),
           ],
         ]);
-      if (key == 'orders')
+      }
+      if (key == 'orders') {
         return StreamBuilder(
           stream: Stream.periodic(const Duration(seconds: 15), (i) => i),
           builder: (c, _) => list([
@@ -515,6 +523,7 @@ class _Section extends State<ProfileSection> {
               ),
           ]),
         );
+      }
       return list([
         for (final e in s.notices)
           ListTile(

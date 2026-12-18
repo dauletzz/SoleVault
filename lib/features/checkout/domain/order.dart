@@ -1,8 +1,14 @@
 import '../../cart/domain/bag.dart';
 
 class Address {
-  final String id, city, street, recipient, phone;
-  final String? apartment, notes;
+  final String id;
+  final String city;
+  final String street;
+  final String recipient;
+  final String phone;
+  final String? apartment;
+  final String? notes;
+
   const Address({
     required this.id,
     required this.city,
@@ -20,9 +26,16 @@ enum Delivery {
   express(3990, 0, 1);
 
   const Delivery(this.fee, this.minDays, this.maxDays);
-  final int fee, minDays, maxDays;
-  static const freeAt = 100000;
-  int cost(int net) => this == courier && net >= freeAt ? 0 : fee;
+
+  final int fee;
+  final int minDays;
+  final int maxDays;
+
+  static const int freeAt = 100000;
+
+  int cost(int net) {
+    return this == courier && net >= freeAt ? 0 : fee;
+  }
 }
 
 enum PaymentMethod { card, kaspi, applePay, cash }
@@ -30,15 +43,18 @@ enum PaymentMethod { card, kaspi, applePay, cash }
 enum Network { visa, mastercard }
 
 class SavedCard {
-  final String token, lastFour;
+  final String token;
+  final String lastFour;
   final Network network;
+
   SavedCard({
     required this.token,
     required this.lastFour,
     required this.network,
   }) {
-    if (token.isEmpty || !RegExp(r'^\d{4}$').hasMatch(lastFour))
+    if (token.isEmpty || !RegExp(r'^\d{4}$').hasMatch(lastFour)) {
       throw ArgumentError('Неверная маска карты');
+    }
   }
 }
 
@@ -48,9 +64,13 @@ typedef TrackingEvent = ({OrderStatus status, DateTime time});
 
 class OrderLine {
   final LineId id;
-  final String brand, model, color;
+  final String brand;
+  final String model;
+  final String color;
   final Uri photo;
-  final int unitPrice, quantity;
+  final int unitPrice;
+  final int quantity;
+
   const OrderLine({
     required this.id,
     required this.brand,
@@ -60,25 +80,32 @@ class OrderLine {
     required this.unitPrice,
     required this.quantity,
   });
-  factory OrderLine.freeze(BagItem item) => OrderLine(
-    id: item.id,
-    brand: item.shoe.brand,
-    model: item.shoe.model,
-    color: item.color.name,
-    photo: item.color.photos.first,
-    unitPrice: item.shoe.price,
-    quantity: item.quantity,
-  );
+
+  factory OrderLine.freeze(BagItem item) {
+    return OrderLine(
+      id: item.id,
+      brand: item.shoe.brand,
+      model: item.shoe.model,
+      color: item.color.name,
+      photo: item.color.photos.first,
+      unitPrice: item.shoe.price,
+      quantity: item.quantity,
+    );
+  }
 }
 
 class Order {
-  final String number, ownerId;
+  final String number;
+  final String ownerId;
   final Address address;
   final Delivery delivery;
   final PaymentMethod method;
-  final int shipping, discount;
+  final int shipping;
+  final int discount;
+
   final List<OrderLine> lines;
   final List<TrackingEvent> events;
+
   Order({
     required this.number,
     required this.ownerId,
@@ -95,10 +122,19 @@ class Order {
         this.events.isEmpty ||
         shipping < 0 ||
         discount < 0 ||
-        discount > subtotal)
+        discount > subtotal) {
       throw ArgumentError('Проверьте заказ');
+    }
   }
+
   OrderStatus get status => events.last.status;
-  int get subtotal => lines.fold(0, (s, l) => s + l.unitPrice * l.quantity);
+
+  int get subtotal {
+    return lines.fold<int>(
+      0,
+      (sum, item) => sum + item.unitPrice * item.quantity,
+    );
+  }
+
   int get total => subtotal - discount + shipping;
 }

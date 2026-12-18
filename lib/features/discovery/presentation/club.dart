@@ -25,8 +25,9 @@ class _MatchState extends State<MatchPage> {
   void vote(bool like) {
     if (at >= deck.length) return;
     final p = deck[at];
-    if (like && !context.s.likes.contains(p.id))
+    if (like && !context.s.likes.contains(p.id)) {
       context.shop.toggle('likes', p.id);
+    }
     setState(() => at++);
   }
 

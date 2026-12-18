@@ -14,7 +14,7 @@ class Launch extends StatelessWidget {
       body: Center(
         child: BlocBuilder<GateCubit, Gate>(
           builder: (c, g) {
-            if (g == Gate.broken)
+            if (g == Gate.broken) {
               return Padding(
                 padding: pad,
                 child: Column(
@@ -38,6 +38,7 @@ class Launch extends StatelessWidget {
                   ],
                 ),
               );
+            }
             return TweenAnimationBuilder<double>(
               tween: Tween(begin: 0, end: 1),
               duration: const Duration(milliseconds: 2250),
@@ -358,7 +359,7 @@ class _AuthState extends State<AuthPage> {
         }
       }
     } catch (e) {
-      if (mounted)
+      if (mounted) {
         setState(
           () => error = switch (e) {
             AuthIssue.duplicate => 'Этот адрес уже зарегистрирован',
@@ -369,6 +370,7 @@ class _AuthState extends State<AuthPage> {
             _ => 'Не удалось выполнить вход. Повторите попытку.',
           },
         );
+      }
     } finally {
       if (mounted) setState(() => busy = false);
     }

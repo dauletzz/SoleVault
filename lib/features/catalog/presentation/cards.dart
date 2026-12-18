@@ -5,10 +5,7 @@ void details(BuildContext c, Sneaker p, {String? tag, String? variant}) {
   c.push(
     Uri(
       path: '/shoe/${p.id}',
-      queryParameters: {
-        if (tag != null) 'hero': tag,
-        if (variant != null) 'color': variant,
-      },
+      queryParameters: {'hero': ?tag, 'color': ?variant},
     ).toString(),
   );
 }
@@ -90,11 +87,11 @@ class ProductCard extends StatelessWidget {
                 tooltip: c.tr('Сравнение', 'Салыстыру', 'Compare'),
                 onPressed: () {
                   c.shop.toggle('compare', p.id);
-                  if (!active)
+                  if (!active) {
                     c.say(
-                      c.tr('В сравнении', 'Салыстыруда', 'Comparing') +
-                          ' · ${c.s.compare.length}/2',
+                      '${c.tr('В сравнении', 'Салыстыруда', 'Comparing')} · ${c.s.compare.length}/2',
                     );
+                  }
                 },
                 icon: Icon(
                   active ? Icons.check_circle : Icons.balance,

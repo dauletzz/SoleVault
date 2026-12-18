@@ -32,8 +32,9 @@ enum Tone {
 class Rating {
   final List<int> counts;
   Rating(Iterable<int> histogram) : counts = List.unmodifiable(histogram) {
-    if (counts.length != 5 || counts.any((v) => v < 0))
+    if (counts.length != 5 || counts.any((v) => v < 0)) {
       throw ArgumentError('Нужны пять неотрицательных значений');
+    }
   }
   int get total => counts.fold(0, (s, n) => s + n);
   double get mean => total == 0
@@ -63,11 +64,13 @@ class Colorway {
     if (id.isEmpty ||
         name.trim().isEmpty ||
         stock.isEmpty ||
-        stock.entries.any((e) => e.key <= 0 || e.value < 0))
+        stock.entries.any((e) => e.key <= 0 || e.value < 0)) {
       throw ArgumentError('Некорректный остаток или цвет');
+    }
     if (photos.toSet().length < 3 ||
-        photos.any((p) => p.scheme != 'https' || p.host.isEmpty))
+        photos.any((p) => p.scheme != 'https' || p.host.isEmpty)) {
       throw ArgumentError('Нужны три разных HTTPS-фото');
+    }
   }
   bool available(int size) => (stock[size] ?? 0) > 0;
   bool get inStock => stock.values.any((n) => n > 0);
@@ -95,11 +98,13 @@ class Sneaker {
   }) : variants = List.unmodifiable(variants) {
     if ([id, brand, model, description].any((s) => s.trim().isEmpty) ||
         price <= 0 ||
-        originalPrice < price)
+        originalPrice < price) {
       throw ArgumentError('Некорректное описание или цена');
+    }
     if (variants.isEmpty ||
-        variants.map((v) => v.id).toSet().length != variants.length)
+        variants.map((v) => v.id).toSet().length != variants.length) {
       throw ArgumentError('Проверьте расцветки');
+    }
   }
   int get discountPercent =>
       ((originalPrice - price) * 100 / originalPrice).round();

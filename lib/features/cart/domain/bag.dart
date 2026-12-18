@@ -12,8 +12,9 @@ class BagItem {
     required this.size,
     this.quantity = 1,
   }) {
-    if (quantity < 1 || quantity > (color.stock[size] ?? 0))
+    if (quantity < 1 || quantity > (color.stock[size] ?? 0)) {
       throw ArgumentError('Недостаточно товара');
+    }
   }
   LineId get id => (product: shoe.id, variant: variantId, size: size);
   Colorway get color => shoe.variants.singleWhere((v) => v.id == variantId);
@@ -41,8 +42,9 @@ class Bag {
   final Promo? promo;
   Bag(Iterable<BagItem> lines, {this.promo})
     : items = List.unmodifiable(lines) {
-    if (items.map((e) => e.id).toSet().length != items.length)
+    if (items.map((e) => e.id).toSet().length != items.length) {
       throw ArgumentError('Объедините одинаковые позиции');
+    }
   }
   int get quantity => items.fold(0, (a, i) => a + i.quantity);
   int get subtotal => items.fold(0, (a, i) => a + i.amount);

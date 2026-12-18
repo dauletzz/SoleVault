@@ -23,15 +23,18 @@ class CatalogQuery {
     this.order = SortOrder.featured,
   });
   bool matches(Sneaker shoe) {
-    if (!shoe.title.toLowerCase().contains(search.trim().toLowerCase()))
+    if (!shoe.title.toLowerCase().contains(search.trim().toLowerCase())) {
       return false;
+    }
     if (brands.isNotEmpty && !brands.contains(shoe.brand)) return false;
-    if (categories.isNotEmpty && !categories.contains(shoe.category))
+    if (categories.isNotEmpty && !categories.contains(shoe.category)) {
       return false;
+    }
     if (shoe.price < minPrice ||
         shoe.price > maxPrice ||
-        onlySale && shoe.discountPercent == 0)
+        onlySale && shoe.discountPercent == 0) {
       return false;
+    }
     // Выбранный размер должен быть доступен именно в подходящей расцветке.
     return shoe.variants.any(
       (v) =>

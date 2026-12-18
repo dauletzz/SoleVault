@@ -40,8 +40,9 @@ class CatalogCodec {
         .cast<Json>()
         .map(_product)
         .toList();
-    if (result.map((p) => p.id).toSet().length != result.length)
+    if (result.map((p) => p.id).toSet().length != result.length) {
       throw const FormatException('Повтор SKU');
+    }
     return List.unmodifiable(result);
   }
 }
@@ -79,8 +80,9 @@ class LocalCatalog implements CatalogRepository {
     int offset = 0,
     int limit = 16,
   }) async {
-    if (offset < 0 || limit <= 0 || limit > 100)
+    if (offset < 0 || limit <= 0 || limit > 100) {
       throw ArgumentError('Недопустимые границы страницы');
+    }
     final matches = (await _all()).where(query.matches).toList();
     if (query.order != SortOrder.featured) {
       matches.sort((a, b) {

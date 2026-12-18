@@ -90,7 +90,7 @@ Future<String?> pick(BuildContext context) async {
     ).invokeMethod<Uint8List>('photo', camera);
     return bytes == null ? null : base64Encode(bytes);
   } catch (_) {
-    if (context.mounted)
+    if (context.mounted) {
       context.say(
         context.tr(
           'Не удалось получить фото',
@@ -98,6 +98,7 @@ Future<String?> pick(BuildContext context) async {
           'Photo unavailable',
         ),
       );
+    }
     return null;
   }
 }

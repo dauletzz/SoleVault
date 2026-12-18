@@ -53,21 +53,24 @@ class SampleCubit extends Cubit<SampleState> {
 
   void step(int delta) {
     final s = state;
-    if (s is Selection)
+    if (s is Selection) {
       emit(Selection(s.items, index: (s.index + delta) % s.items.length));
+    }
   }
 
   void recolor(int value) {
     final s = state;
-    if (s is Selection && value >= 0 && value < s.shoe.variants.length)
+    if (s is Selection && value >= 0 && value < s.shoe.variants.length) {
       emit(Selection(s.items, index: s.index, variant: value));
+    }
   }
 
   void turn(int value) {
     final s = state;
-    if (s is Selection && value >= 0 && value < s.color.photos.length)
+    if (s is Selection && value >= 0 && value < s.color.photos.length) {
       emit(
         Selection(s.items, index: s.index, variant: s.variant, photo: value),
       );
+    }
   }
 }

@@ -56,8 +56,9 @@ class LocalAuth implements AuthRepository {
     await _wait();
     if (name.trim().length < 2 ||
         !validEmail(email) ||
-        !validPassword(password))
+        !validPassword(password)) {
       throw AuthIssue.invalid;
+    }
     if (await vault.read(_key(email)) != null) throw AuthIssue.duplicate;
     final salt = nonce();
     final user = {
@@ -116,8 +117,9 @@ class LocalAuth implements AuthRepository {
     if (request == null ||
         request.email != _key(email) ||
         request.pin != code ||
-        !DateTime.now().isBefore(request.expires))
+        !DateTime.now().isBefore(request.expires)) {
       throw AuthIssue.expired;
+    }
     if (!validPassword(password)) throw AuthIssue.invalid;
     final user = await vault.read(_key(email));
     if (user == null) throw AuthIssue.unknown;

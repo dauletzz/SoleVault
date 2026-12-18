@@ -105,7 +105,7 @@ GoRouter routes(GateCubit auth) {
         final p = c.s.products
             .where((v) => v.id == s.pathParameters['id'])
             .firstOrNull;
-        if (p == null)
+        if (p == null) {
           return Screen(
             'SoleVault',
             Empty(
@@ -113,6 +113,7 @@ GoRouter routes(GateCubit auth) {
               tap: () => c.go('/catalog'),
             ),
           );
+        }
         return Detail(
           p,
           hero: s.uri.queryParameters['hero'],
