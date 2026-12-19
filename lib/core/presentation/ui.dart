@@ -329,7 +329,7 @@ class BagIcon extends StatelessWidget {
     final count = context.select<ShopCubit, int>((c) => c.state.count);
     return IconButton(
       tooltip: context.tr('Корзина', 'Себет', 'Bag'),
-      onPressed: () => context.push('/bag'),
+      onPressed: () => context.go('/bag'),
       icon: Container(
         key: target,
         child: AnimatedSwitcher(
